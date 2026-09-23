@@ -1,0 +1,276 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-clan);
+  --font-mono: ui-monospace, monospace;
+  --font-heading: var(--font-clan);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: #1e3791;
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: #1e3791;
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+/* --- TSB fonts ---------------------------------------------------------
+   The font files are licensed and not part of the repository. Netlify
+   downloads them at build time via $FONTS_URL into public/fonts (see
+   netlify.toml). For local development, put the .woff files there. */
+
+@font-face {
+  font-family: "Clan Pro";
+  src: url("/fonts/ClanWebPro-News.woff") format("woff");
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "Clan Pro";
+  src: url("/fonts/ClanWebPro-Bold.woff") format("woff");
+  font-weight: bold;
+}
+
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("/fonts/SourceSerifPro-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("/fonts/SourceSerifPro-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* --- TSB design tokens (values from the 2025 report) ------------------- */
+
+@theme {
+  /* Absolute 4px steps: html has font-size 14px, so rem-based spacing
+     would not match the pixel values of the design. p-6 = 24px. */
+  --spacing: 4px;
+
+  --breakpoint-smaller: 70rem; /* 1120px */
+
+  --container-smaller: 1120px;
+  --container-content: 1280px;
+  --container-larger: 1344px;
+
+  --color-tsb-blue: #1e3791;
+  --color-tsb-tint: rgb(30 55 145 / 0.08);
+  --color-tsb-light: #f6f7fb;
+
+  --font-clan: "Clan Pro", sans-serif;
+  --font-serif: "Source Serif Pro", serif;
+
+  --text-h1: 80px;
+  --text-h1--line-height: 102px;
+  --text-h1-mobile: 40px;
+  --text-h1-mobile--line-height: 51px;
+  --text-h2: 48px;
+  --text-h2--line-height: 61px;
+  --text-h2-mobile: 32px;
+  --text-h2-mobile--line-height: 41px;
+  --text-h3: 32px;
+  --text-h3--line-height: 41px;
+  --text-h3-mobile: 24px;
+  --text-h3-mobile--line-height: 30px;
+  --text-h4: 24px;
+  --text-h4--line-height: 30px;
+  --text-h4-mobile: 20px;
+  --text-h4-mobile--line-height: 25px;
+  /* Card headings in slider (mobile) and outro */
+  --text-card-title: 24px;
+  --text-card-title--line-height: 41px;
+  --text-card-title-mobile: 20px;
+  --text-card-title-mobile--line-height: 30px;
+  --text-sticky-title: 24px;
+  --text-sticky-title--line-height: 32px;
+  --text-body: 16px;
+  --text-body--line-height: 26px;
+  --text-intro: 28px;
+  --text-intro--line-height: 1.5;
+  --text-intro-mobile: 18px;
+  --text-intro-mobile--line-height: 1.4;
+  --text-lead-mobile: 20px;
+  --text-lead-mobile--line-height: 28px;
+  --text-caption: 12px;
+  --text-caption--line-height: 26px;
+  --text-footer: 16px;
+  --text-footer--line-height: normal;
+
+  --radius-hairline: 1px;
+  --radius-card: 3px;
+
+  --shadow-nav: 0 0 1px 0 rgb(0 0 0 / 0.24), 0 0 16px 2px rgb(0 0 0 / 0.16);
+  --shadow-drop: 0 0 4px 2px rgb(0 0 0 / 0.25);
+  --shadow-portrait: 24px 24px 0 0 #1e3791;
+
+  --animate-bounce-down: bounce-down 2s infinite;
+  --animate-fade-in: fade-in 0.5s ease-in-out forwards;
+
+  @keyframes bounce-down {
+    0%,
+    40% {
+      transform: translateY(0);
+    }
+    20% {
+      transform: translateY(15px);
+    }
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
+
+/* Section that spans the full viewport width inside the centered page. */
+@utility full-bleed {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    text-wrap: balance;
+  }
+  html {
+    font-size: 14px;
+    /* Browser default like 2025 (Preflight sets 1.5) */
+    line-height: normal;
+  }
+  body {
+    @apply bg-background font-serif text-foreground;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-clan font-bold hyphens-none;
+  }
+  h1 {
+    @apply text-h1-mobile text-white md:text-h1;
+  }
+  h2 {
+    @apply text-h2-mobile text-white md:text-h2;
+  }
+  h3 {
+    @apply text-h3-mobile md:text-h3;
+  }
+  h4 {
+    @apply text-h4-mobile text-white md:text-h4;
+  }
+}
