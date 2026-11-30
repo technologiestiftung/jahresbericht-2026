@@ -47,18 +47,23 @@ export type ReviewItem = {
 export type Project = {
   id: string;
   title: string;
+  /** Optional line below the title */
+  subtitle?: string;
   paragraph: string;
   link?: string;
+  /** Button label; falls back to `labels.projectButton` */
+  btnText?: string;
   img: ContentImage;
 };
 
 export type ChapterId =
   | "smartCity"
+  | "kiVerwaltung"
+  | "publicData"
+  | "resilienz"
   | "neueTechnologien"
-  | "bildung"
   | "kultur"
-  | "prototyping"
-  | "weitereAktivitaeten";
+  | "bildung";
 
 export type Chapter = {
   id: ChapterId;
