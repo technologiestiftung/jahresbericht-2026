@@ -3,6 +3,7 @@ import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { LinkButton } from "@/components/link-button";
 import { RichText } from "@/components/rich-text";
 import content, { type Chapter } from "@/content";
+import { cn } from "@/lib/utils";
 
 type ProjectStickyProps = {
   chapter: Chapter;
@@ -76,8 +77,17 @@ export function ProjectSticky({ chapter }: ProjectStickyProps) {
               <RichText
                 as='h3'
                 html={project.title}
-                className='mb-6 text-sticky-title text-tsb-blue xl:mt-0.75 xl:mb-6.75'
+                className={cn(
+                  "text-sticky-title text-tsb-blue xl:mt-0.75",
+                  project.subtitle ? "mb-2" : "mb-6 xl:mb-6.75",
+                )}
               />
+              {project.subtitle && (
+                <RichText
+                  html={project.subtitle}
+                  className='mb-6 font-clan text-body font-bold text-tsb-blue xl:mb-6.75'
+                />
+              )}
               <RichText
                 html={project.paragraph}
                 className='font-serif text-body hyphens-auto text-tsb-blue'
@@ -85,7 +95,7 @@ export function ProjectSticky({ chapter }: ProjectStickyProps) {
               {project.link && (
                 <LinkButton
                   href={project.link}
-                  label={content.labels.projectButton}
+                  label={project.btnText ?? content.labels.projectButton}
                   className='mt-6 xl:mt-6.75'
                 />
               )}
