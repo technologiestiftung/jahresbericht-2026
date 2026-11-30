@@ -1,0 +1,26 @@
+<svg role="img" aria-labelledby="svgTitle svgDesc" width="204" height="204" viewBox="60 60 380 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title id="svgTitle">KI in der Verwaltung Icon</title>
+  <desc id="svgDesc">Eine Outline-Illustration: Ein Roboterkopf und ein Mauszeiger, daneben ein Bürogebäude</desc>
+  <g>
+    <path d="M331.41,296.44h.1" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M331.41,336.44h.1" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M331.41,256.44h.1" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M371.41,296.44h.1" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M371.41,336.44h.1" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M371.41,256.44h.1" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M291.41,296.44h.1" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M291.41,336.44h.1" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M291.41,256.44h.1" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M301.41,416.44v-30c0-5.53,4.48-10,10-10h40c5.52,0,10,4.47,10,10v30" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M271.41,216.44h120c11.04,0,20,8.95,20,20v160c0,11.04-8.96,20-20,20h-120c-11.05,0-20-8.96-20-20v-152.88" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+  </g>
+  <g>
+    <path d="M190.59,123.56v-40h-40" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <rect x="110.59" y="123.56" width="160" height="120" rx="20" ry="20" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M90.59,183.56h20" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M270.59,183.56h20" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M220.59,173.56v20" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M160.59,173.56v20" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+  </g>
+  <path d="M130.31,282.33c-.84-1.98.08-4.26,2.06-5.1.97-.41,2.07-.41,3.04,0l85.83,35.12c2,.81,2.95,3.09,2.13,5.09-.48,1.16-1.48,2.02-2.71,2.31l-33.93,8.13c-2.86.68-5.09,2.91-5.78,5.76l-8.11,33.95c-.49,2.09-2.59,3.4-4.69,2.9-1.23-.29-2.25-1.15-2.73-2.33L130.31,282.33Z" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+</svg>
