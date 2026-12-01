@@ -83,24 +83,23 @@
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
 
-      <script>
-        var _paq = (window._paq = window._paq || []);
-        _paq.push(["trackPageView"]);
-        _paq.push(["enableLinkTracking"]);
+    <script>
+      var _paq = (window._paq = window._paq || []);
+      _paq.push(["trackPageView"]);
+      _paq.push(["enableLinkTracking"]);
 
-        (function () {
-          var u = "https://stats.ts.berlin/";
+      (function () {
+        var u = "https://stats.ts.berlin/";
 
-          _paq.push(["setTrackerUrl", u + "matomo.php"]);
-          _paq.push(["setSiteId", "61"]);
-          var d = document,
-            g = d.createElement("script"),
-            s = d.getElementsByTagName("script")[0];
-          g.async = true;
-          g.src = u + "matomo.js";
-          s.parentNode.insertBefore(g, s);
-        })();
-      </script>
-   
+        _paq.push(["setTrackerUrl", u + "matomo.php"]);
+        _paq.push(["setSiteId", "61"]);
+        var d = document,
+          g = d.createElement("script"),
+          s = d.getElementsByTagName("script")[0];
+        g.async = true;
+        g.src = u + "matomo.js";
+        s.parentNode.insertBefore(g, s);
+      })();
+    </script>
   </body>
 </html>
