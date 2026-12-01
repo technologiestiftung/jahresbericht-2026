@@ -47,6 +47,11 @@ export function ProjectSticky({ chapter }: ProjectStickyProps) {
         style={{ "--bg": `url('${bgUrl}')` } as CSSProperties}
         className='sticky top-0 right-0 -z-1 flex h-full min-h-screen w-full flex-col items-center justify-center bg-(image:--bg) bg-cover bg-center bg-no-repeat max-xl:animate-fade-in xl:h-auto xl:bg-none'
       >
+        <div
+          role='img'
+          aria-label={img.alt}
+          className='absolute inset-0 xl:hidden'
+        />
         <img
           src={img.src}
           alt={img.alt}
