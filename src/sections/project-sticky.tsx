@@ -54,7 +54,7 @@ export function ProjectSticky({ chapter }: ProjectStickyProps) {
         />
         {img.copyright && (
           <div className='hidden w-255.75 xl:block'>
-            <p className='font-serif text-caption text-black/30'>
+            <p className='font-serif text-caption text-black/60'>
               {img.copyright}
             </p>
           </div>
