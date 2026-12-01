@@ -2,18 +2,20 @@ const content = {
   intro: {
     headline: "Jahresbericht<br>2026",
     logo: {
-      src: "assets/10-Logos/TSB-Schriftzug-White.svg",
+      src: "assets/11-Logos/TSB-Schriftzug-White.svg",
       alt: "Wortmarke der Technologiestiftung Berlin",
     },
     header: {
-      src: "assets/10-Logos/TSB-Logo.svg",
+      src: "assets/11-Logos/TSB-Logo.svg",
       alt: "Visual der Technologiestiftung Berlin: Outlinegrafik einer Form, die an gefaltetes Papier erinnert.",
     },
   },
   offenheit: {
-    title: "Für das lebenswerte Berlin von morgen",
-    text: "Wir sind die Technologiestiftung Berlin &ndash; rund 100 Köpfe, die sich für die gemeinwohlorientierte Digitalisierung unserer Hauptstadt einsetzen. Unsere Vision: Wir engagieren uns für ein Berlin, das nicht nur digitaler wird, sondern auch lebenswerter.",
+    title: "Für eine menschengerechte Digitalisierung",
+    text: "Berlin verändert sich und damit die Art, wie wir leben, arbeiten und lernen. Die Technologiestiftung gestaltet diese Entwicklung seit vielen Jahren mit. Gemeinsam mit Menschen aus Verwaltung und Stadtgesellschaft entwickeln wir digitale Lösungen für ein lebenswertes Berlin. Dabei orientieren wir uns am Gemeinwohl und setzen auf Zusammenarbeit. Unsere Erfahrungen teilen wir auch über die Stadtgrenzen hinaus.",
   },
+  // TODO 2026 text: the Vorwort text is not ready yet ("not ready yet" in the PDF).
+  // Title, pull quotes and texts below are still from 2025 – only the portraits are new.
   vorwort: {
     title:
       "Seit über 30 Jahren für das Berlin von morgen.<br>Mit den Technologien von heute.",
@@ -21,7 +23,7 @@ const content = {
       {
         name: "Nicolas Zimmer",
         img: {
-          src: "assets/01-Vorwort/TSB-Jahresbericht-2024-Vorwort-Nicolas_Zimmer.webp",
+          src: "assets/01-Vorwort/TSB-Microsite-2026-Vorwort-01-Nicolas_Zimmer.webp",
           alt: "Porträt von Nicolas Zimmer",
         },
         vorwort:
@@ -33,7 +35,7 @@ const content = {
       {
         name: "Matthias Patz",
         img: {
-          src: "assets/01-Vorwort/TSB-Jahresbericht-2024-Vorwort-Matthias_Patz.webp",
+          src: "assets/01-Vorwort/TSB-Microsite-2026-Vorwort-02-Matthias_Patz.webp",
           alt: "Porträt von Matthias Patz",
         },
         vorwort:
@@ -50,182 +52,146 @@ const content = {
       {
         title: "Januar",
         content:
-          "Rein ins Fairgnügen! Über 400 kostenfreie oder vergünstigte Angebote gibt es in Berlin &ndash; Fairgnügen zeigt sie ab sofort auf einen Klick.",
-        link: "https://fairgnuegen.berlin.de/",
-        btnText: "Mehr zu Fairgnügen",
+          "Vorhang auf für den Treebot: Unser Talking Treebot, der Bäumen mithilfe von KI eine Stimme gibt, ist als Teil der Ausstellung &bdquo;TechTales&ldquo; im UNI_VERSUM der Technischen Universität Berlin zu Gast.",
         img: {
-          src: "assets/02-Rueckblick/TSB-Microsite-Jahr-01-Fairgnuegen.webp",
-          alt: "Eine Hand hält ein Smartphone, auf dem die Anwendung &bdquo;Fairgnügen&ldquo; zu sehen ist. Eine Karte von Berlin mit Orten, an denen vergünstigte Angebote zu finden sind.",
+          src: "assets/02-Rueckblick/TSB-Microsite-2026-Chronologie-01.webp",
+          alt: "Ein großer, mit grünem Moos bewachsener Baum füllt einen Ausstellungsraum. An den Ästen hängen leuchtende, blumenartige Objekte, darunter ein Bildschirm mit Daten. Am Boden stehen grüne Sitzhocker und ein Moosteppich.",
         },
         imgPosition: "left",
+        btnText: "Talking Treebot entdecken",
+        link: "https://citylab-berlin.org/projekte/talking-treebot/",
       },
       {
         title: "Februar",
         content:
-          "Startschuss für den Data Hub Berlin &ndash; wir entwickeln Berlins Baukasten für die Arbeit mit Daten und begleiten erste Anwendungsfälle.",
-        link: "https://data-hub.berlin/",
-        btnText: "Mehr zum Data Hub Berlin",
+          "Startschuss für Einfach Wissen: Unsere neue Reihe mit rbb24 Inforadio startet mit Prof. Dr. Jeanette Hofmann, die mit Axel Dorloff über Desinformation als politische Strategie spricht.",
         img: {
-          src: "assets/02-Rueckblick/TSB-Microsite-Jahr-02-DataHub.webp",
-          alt: "3 Personen stehen hinter einem Stehtisch, auf dem ein Laptop steht. Der Bildschirm zeigt die Webseite des &bdquo;Data Hub-Prototypen&ldquo;, der Aufsteller im Hintergrund der Personen verrät, dass die Personen sich auf der CIVI/CON befinden.",
+          src: "assets/02-Rueckblick/TSB-Microsite-2026-Chronologie-02.webp",
+          alt: "Podiumsgespräch: Frau mit roter Brille spricht im Sessel, hinten Logos von Technologiestiftung Berlin und rbb Inforadio.",
         },
         imgPosition: "right",
+        btnText: "Über Einfach Wissen",
+        link: "https://www.technologiestiftung-berlin.de/wissenschaft-im-gespraech-mit-berlin",
       },
       {
         title: "März",
         content:
-          "Zu Gast im Kulturausschuss des Abgeordnetenhauses: Das Thema der Stunde ist auch hier KI &ndash; und unser kulturBdigital-Team darf natürlich nicht fehlen.",
-        link: "https://www.linkedin.com/posts/kulturbdigital_ki-in-der-kultur-recap-zu-unserem-fachbeitrag-activity-7310608604200394756-Axht?utm_source=share&utm_medium=member_desktop&rcm=ACoAABjg1b0Bb80a1_3MRtplZeyZQvis7F1iLmc",
-        btnText: "Mehr zu KI in der Kultur",
+          "Ahoi aus Hamburg! Unser Public-Data-Team ist mit der Senatskanzlei bei der Tagung &bdquo;Urbane Datenplattformen &ndash; Dare to share&ldquo; zu Gast.",
         img: {
-          src: "assets/02-Rueckblick/TSB-Microsite-Jahr-03-Kulturausschuss-c-Silvia_Faulstich.webp",
-          alt: "Ein Selfie zeigt zwei Personen, die in die Kamera lächeln. Ein Schild mit der Beschriftung &bdquo;Sitzungssaal&ldquo; im Hintergrund verrät, dass sie sich im Abgeordnetenhaus befinden.",
+          src: "assets/02-Rueckblick/TSB-Microsite-2026-Chronologie-03.webp",
+          alt: "Vier Personen stehen lächelnd nebeneinander in einem Raum mit Holzboden, vor einem Banner der „Urban Data Platform Hamburg“ mit der Aufschrift „Tschüss Datensilos, mehr Transparenz“.",
         },
         imgPosition: "left",
+        btnText: "Mehr zum Data Hub Berlin ",
+        link: "https://data-hub.berlin/",
       },
       {
         title: "April",
         content:
-          "Wir feiern den bundesweiten Girls&rsquo;Day: Mit Mädchen ab 13 Jahren zeigen unsere Kolleginnen, wie man Daten greifbar macht.",
-        link: "https://www.technologiestiftung-berlin.de/profil/blog/jobs-mit-daten",
-        btnText: "Mehr zu Zukunftjobs mit Daten",
+          "Wir feiern den Girls&rsquo;Day! Drei Workshops voller neuer Eindrücke: von ersten Dateneinblicken über eine eigene App per Vibecoding bis zum Einstieg in die Hardware-Welt.",
         img: {
-          src: "assets/02-Rueckblick/TSB-Microsite-Jahr-04-GirlsDay-c-Marie_Liebscher.webp",
-          alt: "Vier Mädchen stehen an einem Tisch, vor ihnen das Material für die Erstellung eines Schlüsselbundes.",
+          src: "assets/02-Rueckblick/TSB-Microsite-2026-Chronologie-04.webp",
+          alt: "Zwei Mädchen sitzen nebeneinander an einem Tisch mit mehreren Laptops, LED-Bauteilen und Kabeln, eine von ihnen hält ein Smartphone in der Hand.",
         },
         imgPosition: "right",
+        btnText: "Workshop Datenkompetenz am Schlüsselbund ",
+        link: "https://citylab-berlin.org/blog/datenkompetenz-am-schluesselbund/ ",
       },
       {
         title: "Mai",
         content:
-          "So sehen die Sieger:innen der Herzen aus: Bei der Challenge zur Entwicklung eines Post-COVID-Datenmodells belegen wir Platz 2.",
-        link: "https://www.linkedin.com/posts/technologiestiftung_postcovid-datenmodell-publicdata-activity-7325542313429024770-BM78?utm_source=share&utm_medium=member_desktop&rcm=ACoAABjg1b0Bb80a1_3MRtplZeyZQvis7F1iLmc",
-        btnText: "Zum Anschluss-Post",
+          "Demokratische KI beim Symposium im Publix: Mit Keynote von Dr. Theresa Züger und starken Panels geht es um Verantwortung, Steuerung und Souveränität bei Künstlicher Intelligenz.",
         img: {
-          src: "assets/02-Rueckblick/TSB-Microsite-Jahr-05-PostCovid.webp",
-          alt: "3 Personen posieren mit einem Blumenstrauß vor einer Holzwand.",
+          src: "assets/02-Rueckblick/TSB-Microsite-2026-Chronologie-05.webp",
+          alt: "Eine Person steht mit Mikrofon auf einer Bühne vor einer Leinwand mit der Überschrift „Panel: Wer kontrolliert die KI des Staates?“, davor sitzt das Publikum.",
         },
         imgPosition: "left",
-      },
-      {
-        title: "Mai",
-        content:
-          "Drei Tage re:publica 2026: Beim digitalen Klassentreffen waren unsere Teams von CityLAB und kulturBdigital wieder mit von der Partie und auf insgesamt acht Bühnen vertreten.",
-        link: "https://www.technologiestiftung-berlin.de/profil/blog/von-vibe-coding-bis-digitale-teilhabe-unsere-republica-2025-im-video-rueckblick",
-        btnText: "Zum Video-Rückblick",
-        img: {
-          src: "assets/02-Rueckblick/TSB-Microsite-Jahr-05-repubblica.webp",
-          alt: "3 Personen vom Team kulturBdigital stehen am Stand der Senatsverwaltung für Kultur und Gesellschaftlichen Zusammenhalt auf der re:publica 2026.",
-        },
-        imgPosition: "right",
+        btnText: "Rückblick: Symposium ",
+        link: "https://www.technologiestiftung-berlin.de/profil/blog/rueckblick-symposium-demokratische-ki-berliner-wege-zu-verantwortung-steuerung-und-souveraenitaet",
       },
       {
         title: "Juni",
         content:
-          "Feuerwehr und Kiezbox im Einsatz! Unsere großangelegte Krisenübung zeigt: Eine stromautarke Kommunikation via Notfall-WLAN ist die Zukunft.",
-        link: "https://www.technologiestiftung-berlin.de/profil/blog/jahr-kiezbox-20-wie-geht-krisensichere-hardware-entwicklung-3-learnings",
-        btnText: "Mehr zur Kiezbox",
+          "Willkommen zur Langen Nacht der Wissenschaften! Erfrischungskarte, Gieß den Kiez, Kiezcolors und unser Supertrumpf-Kartenspiel zeigen: Datenvisualisierung macht Spaß.",
         img: {
-          src: "assets/02-Rueckblick/TSB-Microsite-Jahr-06-Kiezbox.webp",
-          alt: "Eine Person kniet neben einer in stabiler Seitenlage liegenden Person und telefoniert. Zwei weitere Personen stehen daneben.",
-        },
-        imgPosition: "left",
-      },
-      {
-        title: "Juni",
-        content:
-          "Zeit für die CityLAB Sommerkonferenz mit rund 900 Gäst:innen, 95 Speaker:innen &ndash; und unzählige Denkanstöße für die digitale Stadt von morgen.",
-        link: "https://citylab-berlin.org/de/blog/die-citylab-sommerkonferenz-2025-unser-rueckblick-in-highlight-bildern/",
-        btnText: "Zum Foto-Rückblick",
-        img: {
-          src: "assets/02-Rueckblick/TSB-Microsite-Jahr-06-Soko-c-Florian_Reimann.webp",
-          alt: "Ein Gruppenbild zeigt das Team des CityLABs und der Technologistiftung Berlin auf der Bühne der Sommerkonferenz 2026. Alle reißen enthusiastisch die Arme nach oben und lachen in die Kamera.",
+          src: "assets/02-Rueckblick/TSB-Microsite-2026-Chronologie-06.webp",
+          alt: "Infostand während der Langen Nacht der Wissenschaften: Holzpavillon, blaue Beachflag mit Logo der Technologiestiftung Berlin, Besucherinnen im Gespräch.",
         },
         imgPosition: "right",
+        btnText: "Mehr zur Langen Nacht der Wissenschaften",
+        link: "https://www.technologiestiftung-berlin.de/lange-nacht-der-wissenschaften ",
       },
       {
         title: "Juli",
         content:
-          "Wie ist der Wasserstand, Berlin? Im Forum Wissenswerte sprechen wir mit Expert:innen zur bedrohten Ressource Wasser.",
-        link: "https://www.technologiestiftung-berlin.de/profil/blog/was-macht-berlin-lebenswert-3-erkenntnisse-zur-wasserstadt-mit-dem-kwb",
-        btnText: "Mehr zur Wasserstadt Berlin",
+          "Kiezcolors International: Nach Wien entwickelt jetzt auch Basel eine eigene Anwendung aus unserem Open-Source-Tool &ndash; und zeigt, wie Flächen im Kiez genutzt werden.",
         img: {
-          src: "assets/02-Rueckblick/TSB-Microsite-Jahr-07-FWW.webp",
-          alt: "Auf der Bühne des Audimax der Technologiestiftung Berlin stehen vier Personen an Stehpulten. Hinter ihnen zeigen Screens das Thema des Gesprächs: Bedrohte Ressource Wasser.",
+          src: "assets/02-Rueckblick/TSB-Microsite-2026-Chronologie-07.webp",
+          alt: "Eine Stadtkarte mit einem markierten Kreis auf einem Stadtplanausschnitt, daneben eine Kiezcolors-Postkarte mit bunten Flächenanteilen (u.\u00A0a. 26\u00A0%, 23\u00A0%, 21\u00A0%, 11\u00A0%) und der Unterschrift „From Berlin to Basel“.",
         },
         imgPosition: "left",
+        btnText: "Kiezcolors erkunden",
+        link: "https://kiezcolors.odis-berlin.de/#13/52.49899/13.3915",
       },
       {
         title: "August",
         content:
-          "Berlin gärtnert! Der Name ist Programm bei der interaktiven Gartenkarte, die unsere Daten-Kolleg:innen mitentwickelt haben.",
-        link: "https://berlingaertnert.odis-berlin.de/",
-        btnText: "Zu Berlin Gärtnert!",
+          "Eine Straße wird klimafit: Mit dem Kiezlabor ziehen wir vom 19. bis 28. August in die Danneckerstraße. Es geht um Entsiegelung, neue Bäume und Regenwasser für einen kühleren Kiez.",
         img: {
-          src: "assets/02-Rueckblick/TSB-Microsite-Jahr-08-BerlinGaertnert.webp",
-          alt: "Zwei Hände halten ein Smartphone mit der Website von Berlin gärtnert!. Im Hintergrund ist ein Busch zu sehen.",
+          src: "assets/02-Rueckblick/TSB-Microsite-2026-Chronologie-08.webp",
+          alt: "Ein Mädchen ruft spielerisch durch einen Verkehrsleitkegel zu einer lachenden Frau, die auf einer mobilen Holzsitzbank sitzt. Daneben eine Infotafel des Kiezlabors, im Hintergrund ein Kleinkind und ein Backsteingebäude.",
         },
         imgPosition: "right",
+        btnText: "Mehr zum Kiezlabor",
+        link: "https://kiezlabor.de/",
       },
       {
         title: "September",
         content:
-          "Das Kulturkataster ist online &ndash; und bringt die datenbasierte Stadtentwicklung für Berlins Kulturszene voran. Wir entwickeln auch an der Version 2.0 weiter mit!",
-        link: "https://kulturkataster.berlin/",
-        btnText: "Zum Kulturkataster",
+          "Berlin, aber krisenfest: Bei der vierten Jahreskonferenz von Gemeinsam Digital: Berlin geht es um Resilienz als Smart-City-Wert &ndash; von Klimaanpassung bis zur demokratischen Handlungsfähigkeit.",
         img: {
-          src: "assets/02-Rueckblick/TSB-Microsite-Jahr-09-Kulturkataster.webp",
-          alt: "Ein Laptop zeigt die Kartenansicht der Website Kulturkataster.",
+          src: "assets/02-Rueckblick/TSB-Microsite-2026-Chronologie-09.webp",
+          alt: "Drei Personen stehen auf einer Bühne vor einer großen Leinwand mit der Aufschrift „Gemeinsam Digital Berlin“, eine Person spricht ins Mikrofon, im Vordergrund sitzt das Publikum in einem historischen Saal mit Kronleuchtern.",
         },
         imgPosition: "left",
+        btnText: "Rückblick GD:B-Jahreskonferenz ",
+        link: "https://citylab-berlin.org/blog/was-macht-eine-stadt-krisenfest/",
       },
       {
         title: "Oktober",
         content:
-          "Bäumen mithilfe von KI eine Stimme geben? Das geht. Wie genau, weiß unser  Digital Services Team, das mit dem Talking Treebot bis nach Spanien gereist ist.",
-        link: "https://www.linkedin.com/feed/update/urn:li:activity:7382400453290086400",
-        btnText: "Mehr zur Treebot-Exkursion",
+          "On/Off: Unter dem Motto &bdquo;On/Off&ldquo; blickt die achte kulturBdigital-Konferenz auf Kontinuitäten und Brüche der Digitalisierung im Kulturbereich.",
         img: {
-          src: "assets/02-Rueckblick/TSB-Microsite-Jahr-10-Treebot-c-Julia_Zimmermann.webp",
-          alt: "Eine lange Tafel im Grünen umgeben von Personen.",
+          src: "assets/02-Rueckblick/TSB-Microsite-2026-Chronologie-10.webp",
+          alt: "Silvia Faulstich, Bereichsleitung Kultur der Technologiestiftung Berlin, am Pult der „On/Off kulturBdigital Konferenz 2026“, dahinter Leinwand mit Titel und Visual der Konferenz.",
         },
         imgPosition: "right",
-      },
-      {
-        title: "Oktober",
-        content:
-          "Ein Highlight der Berliner Kulturszene &ndash; die kulturBdigital-Jahreskonferenz fand unter dem Motto &bdquo;Besser teilen&ldquo; großen Anklang.",
-        link: "https://www.technologiestiftung-berlin.de/profil/blog/besser-teilen-das-war-die-kulturbdigital-konferenz-2025",
-        btnText: "Zum Video-Rückblick",
-        img: {
-          src: "assets/02-Rueckblick/TSB-Microsite-Jahr-10-kBd_Konferenz.webp",
-          alt: "Drei Personen auf der Bühne der KulturBdigital-Jahreskonferenz. Hinter ihnen auf einem großen Screen wird das Publikum willkommen geheißen.",
-        },
-        imgPosition: "left",
+        btnText: "Rückblick kBd-Konferenz",
+        link: "https://kultur-b-digital.de/blog/on-off-11-impulse-von-der-kulturbdigital-konferenz-2026/",
       },
       {
         title: "November",
         content:
-          "Vorhang auf für BärGPT: Der erste landeseigene KI-Assistent für die Berliner Verwaltung ist da &ndash; nach einem Jahr intensivem Entwickeln und Testen könnten wir nicht stolzer sein!",
-        link: "https://www.baergpt.berlin/",
-        btnText: "Zu BärGPT",
+          "Vorhang auf für die LABnight: Die LABnight 2026 lädt zur Zeitreise durch die CityLAB-Geschichte, zur Ausstellung und zum Brettspiel &bdquo;Die Verwaltungsleiter&ldquo; ein.",
         img: {
-          src: "assets/02-Rueckblick/TSB-Microsite-Jahr-11-BaerGPT.webp",
-          alt: "Blick über die Schulter von zwei Mitarbeitenden des CityLAB auf zwei Screens mit der Anwendung BärGPT und dem dazugehörigen Code.",
+          src: "assets/02-Rueckblick/TSB-Microsite-2026-Chronologie-11.webp",
+          alt: "Eingang der CityLAB-Berlin-Ausstellung: oben Willkommenstext mit Raumplan, unten Bildschirm mit untertiteltem Porträtfilm, zu sehen ist der Leiter des CityLAB Berlin: Dr. Benjamin Seibel.",
         },
-        imgPosition: "right",
+        imgPosition: "left",
+        btnText: "Rückblick LABnight",
+        link: "",
       },
       {
         title: "Dezember",
         content:
-          "Offene Daten, die das Herz erwärmen: Das schafft unser Weihnachtsmarkt-Finder jedes Jahr aufs Neue.",
-        link: "https://weihnachtsmaerkte.odis-berlin.de/",
-        btnText: "Zum Weihnachtsmarkt-Finder",
+          "Wo die Datensterne leuchten: Unser Weihnachtsmarkt-Finder zeigt auch 2026 wieder, wo in Berlin Glühwein und Buden locken &ndash; möglich dank Open Data.",
         img: {
-          src: "assets/02-Rueckblick/TSB-Microsite-Jahr-12-Weihnachtsmarktfinder.webp",
-          alt: "Ein Smartphone, dessen Bildschirm die Anwendung Weihnachtsmarktfinder zeigt.",
+          src: "assets/02-Rueckblick/TSB-Microsite-2026-Chronologie-12.webp",
+          alt: "Mock-up des Weihnachtsmarkt-Finders. Gelbe Sterne auf einer dunkelblauen Karte zeigen, wo Weihnachtsmärkte zu finden sind.",
         },
-        imgPosition: "left",
+        imgPosition: "right",
+        btnText: "Weihnachtsmarkt-Finder erkunden",
+        link: "https://weihnachtsmaerkte.odis-berlin.de/?id=&lang=de",
       },
     ],
   },
@@ -234,30 +200,145 @@ const content = {
       id: "smartCity",
       title: "Smart City",
       navTitle: "Smart City",
-      text: "Stadtentwicklung, die digital ist und alle mitnimmt? Das geht, wenn wir Innovation mit Partizipation verbinden. In Berlin wird gerne mal laut kritisiert, gleichzeitig erledigt die Stadtverwaltung im Stillen jeden Tag unzählige Aufgaben. Um das Leben in der Hauptstadt für alle besser zu machen, schaffen wir Experimentierräume und Beteiligungsformate für Bürgeramt & Co &ndash; und gleichzeitig eine Datenlage, mit der unsere Stadt zukunftsfähiger wird.",
+      text: "Eine digitale Stadt entsteht dort, wo neue Verfahren auf Alltag treffen: in Ämtern, Bezirken und im Kiez. Wir entwickeln Technologien und Formate, die Verwaltung modernisieren und Daten nutzbar machen &ndash; Beteiligung inklusive. Getestet wird mit den Menschen, die sie nutzen, und wir schauen genau hin, was im Alltag wirklich hilft. Dazu zählen Maßnahmen der Berliner Smart City-Strategie ebenso wie KI-Anwendungen für Verwaltungswissen.",
       projects: [
         {
           id: "smartCity1",
           title: "CityLAB Berlin",
           paragraph:
-            "Das CityLAB ist Berlins öffentliches Innovationslabor. Zusammen mit der Verwaltung und Stadtgesellschaft kommen wir hier ins Machen: Wir entwickeln und testen digitale Lösungen, um den Berliner Alltag zu verbessern &ndash; vom ersten landeseigenen KI-Assistenten bis zum Online-Dokumentencheck beim Bürgeramt. Mit dem Stadtlabor2Go bringen wir unsere Arbeitsweisen auch in andere Städte. Bei der diesjährigen CityLAB Sommerkonferenz zeigten über 900 Gäste: Stadt und Land wollen mehr!<br><br>Gefördert von Senatskanzlei Berlin",
+            "Im CityLAB entstehen Ideen, mit denen Berlin ausprobiert, was Verwaltung heute leisten kann. Mal ist das ein KI-Assistent für die Verwaltung, mal ein Plattenspieler, an dem Besuchende mit Holzklötzen den Verkehr auf über 120 Berliner Straßen mischen. Mit dem Stadtlabor2Go wandert diese Arbeitsweise längst auch nach Wiesbaden, Mönchengladbach oder Phnom Penh. Und was macht ein öffentliches Innovationslabor den Rest des Jahres? Bei der CityLAB Sommerkonferenz im Juni gab es darauf 77 Antworten, verteilt auf ebenso viele Programmpunkte vor knapp 1.000 Gäst:innen.<br><br>Gefördert von der Senatskanzlei Berlin",
           link: "https://citylab-berlin.org",
+          btnText: "Zur Webseite",
           img: {
-            src: "assets/03-SmartCity/TSB-Jahresbericht-2024-SmartCity-01.webp",
-            alt: "Die Frontalansicht des Eingangs zum CityLAB Berlin bei Tageslicht, die Tür steht offen.",
+            src: "assets/03-SmartCity/TSB-Microsite-2026-SmartCity-01.webp",
+            alt: "Ausstellungsraum mit schräg angeordneten Leuchtröhren an schwarzen Wänden. Eine Frau mit VR-Brille sitzt vor Bildschirmen zu „Carbon Cycle City“, daneben eine Tafel zur „Quantified Trees – Baumblick App“.",
             copyright: "Foto: Sabine Zoltnere",
           },
         },
+      ],
+    },
+    {
+      id: "kiVerwaltung",
+      title: "KI & Verwaltung",
+      navTitle: "KI & Verwaltung",
+      text: "Was passiert, wenn Künstliche Intelligenz in der Verwaltung mitarbeitet? 2026 zeigte sich in Berlin, wie KI bei zeitaufwendigen Aufgaben unterstützen kann. Dafür entwickeln und erproben wir Anwendungen, die sich an den tatsächlichen Bedürfnissen der Menschen orientieren. Dabei geht es auch um eine grundsätzliche Frage: Wie lässt sich KI so einsetzen, dass die Verwaltung selbstbestimmt arbeiten und die Kontrolle behalten kann?",
+      projects: [
         {
-          id: "smartCity2",
-          title: "Open Data Informationsstelle Berlin (ODIS)",
+          id: "kiVerwaltung1",
+          title: "BärGPT",
           paragraph:
-            "Auf dem Weg zu einer Stadtentwicklung, die auf Datenwissen basiert: Dabei begleitet die Open Data Informationsstelle (ODIS) Berlin seit 2018. Wie lang ist der Rettungsweg in welchem Bezirk? Wie ist die Luftqualität vor der Haustür? Und wo gibt es städtische Gärten zum Mitmachen? Das sind nur einige von unzähligen Fragen, die sich mit offenen Daten beantworten lassen. Damit Berlin beim Thema Open Data weiter vorne liegt, arbeitet unser ODIS Team daran, dass Daten durch neue Technologien zugänglich und damit für alle nutzbar werden.<br><br>Gefördert von Senatskanzlei Berlin",
-          link: "https://odis-berlin.de",
+            "BärGPT hat sich in der Berliner Verwaltung etabliert. Zum ersten Geburtstag im November 2026 zählte der KI-Assistent bereits über 21.000 registrierte Nutzende. Auch technisch ging es voran: Über eine neue Schnittstelle zu Parla greift BärGPT inzwischen auf mehr als 23.000 parlamentarische Dokumente zu. Für seine Entwicklung wurde das CityLAB gemeinsam mit der Senatskanzlei beim European Public Sector Award 2025/2026 mit dem zweiten Platz ausgezeichnet.<br><br>Gefördert von der Senatskanzlei Berlin",
+          link: "https://www.technologiestiftung-berlin.de/projekte/baergpt-ki-assistent-fuer-eine-smarte-verwaltung",
+          btnText: "Zum Projekt",
           img: {
-            src: "assets/03-SmartCity/TSB-Jahresbericht-2024-SmartCity-02.webp",
-            alt: "Outline-Illustration einer abstrahierten Stadtteilkarte, die verschiedene Datensätze der ODIS symbolisieren: eine Frau in einem Swimming Pool; eine zerfließende Uhr auf einer Wartebank; ein Sparschwein; ein Dieb auf einem Fahrrad; Berge von Geld; ein Defibrilator; verschiedene Sportbälle; eine Person im Rollstuhl vor einer Treppe; mehrere Fahrzeuge zwischen Ampeln, Verkehrsschildern und dem Fernsehturm; Solarpaneele.",
+            src: "assets/04-KI-Verwaltung/TSB-Microsite-2026-KI-01.webp",
+            alt: "Laptop auf einem Tisch, daneben Hände von zwei Personen. Auf dem Bildschirm ist der Chat BärGPT geöffnet.",
+            // TODO credit: "wird u. U. in Korrekturschleife ergänzt"
+          },
+        },
+        {
+          id: "kiVerwaltung2",
+          title: "Parla Bund &ndash; Deutschland, was geht?",
+          paragraph:
+            "Parla erleichtert mit KI die Recherche in über 22.000 Dokumenten des Berliner Abgeordnetenhauses. 2026 nahm das Team mit &bdquo;Parla Bund&ldquo; den Bundestag ins Visier: Bei der Mission &bdquo;Deutschland, was geht?&ldquo; von SPRIN-D und Bundesministerium für Digitales und Staatsmodernisierung wurde es als eines von 20 Projekten unter 300 Einreichungen ausgewählt. Das Team bindet den Dokumentenbestand des Bundestages an und testet den Prototyp mit Nutzenden. Am Ende wählt eine Jury fünf Projekte für eine Weiterförderung 2027 aus, dann könnte Parla Bund den nächsten Schritt gehen, um den Zugang zu den Informationen des Bundestags zu erleichtern.<br><br>Gefördert von der Senatskanzlei Berlin",
+          link: "https://www.parla.berlin/",
+          btnText: "Zur Webseite",
+          img: {
+            src: "assets/04-KI-Verwaltung/TSB-Microsite-2026-KI-02.webp",
+            alt: "Hand hält ein Smartphone mit der App Parla, die Beispielfragen zu Berliner Senatsthemen zeigt.",
+            copyright: "Mockup: mockup.store / Freepik",
+          },
+        },
+        {
+          id: "kiVerwaltung3",
+          title: "Beyond Forms",
+          paragraph:
+            "Wer Sozialleistungen beantragt, muss sich durch ein Dickicht an Formularen kämpfen. Bei einigen Verfahren sind 90 Prozent der Erstanträge in Berlin fehlerhaft oder unvollständig. Manche Antragstellende warten bis zu fünf Monate auf eine Antwort. Noch problematischer ist, dass viele Menschen ihre Ansprüche gar nicht erst geltend machen. Das CityLAB erprobte im Projekt Beyond Forms, wie KI-Agenten den Weg durch den Antragsprozess erleichtern können.<br><br>Gefördert von Google.org",
+          link: "https://www.technologiestiftung-berlin.de/projekte/beyond-forms-mit-ki-antraege-bei-behoerden-neu-denken",
+          btnText: "Zum Projekt",
+          img: {
+            src: "assets/04-KI-Verwaltung/TSB-Microsite-2026-KI-03.webp",
+            alt: "Workshop in einem abgedunkelten Raum: Teilnehmende an Tischreihen hören einem Vortragenden zu, auf Leinwänden ist eine Präsentation zu sehen.",
+            // TODO credit: "wird in Korrekturschleife ergänzt"
+          },
+        },
+      ],
+    },
+    {
+      id: "publicData",
+      title: "Public Data",
+      navTitle: "Public Data",
+      text: "Wie verändert sich eine Stadt, wenn sie ihre Daten besser nutzt? Berlin hat dafür reichlich Material. Von Verkehrsplanung bis zur Entwicklung einzelner Kieze liefern Daten neue Perspektiven auf das Stadtleben. Wir arbeiten daran, dieses Wissen für Verwaltung und Stadtgesellschaft nutzbar zu machen. 2026 rückte dabei eine Frage besonders in den Mittelpunkt: Wie lassen sich Daten so verbinden, dass aus ihnen neue Erkenntnisse und bessere Entscheidungen entstehen?",
+      projects: [
+        {
+          id: "publicData1",
+          title: "Open Data Informationsstelle",
+          paragraph:
+            "Offene Daten klingen abstrakt, bis jemand zeigt, wofür sie taugen. Die Open Data Informationsstelle (ODIS) tut das seit 2018, ob bei der Luftqualität vor der eigenen Haustür oder bei der Frage, welche Behörde wofür zuständig ist. Die ODIS macht aus behördlichem Datenmaterial etwas, das tatsächlich jemand nutzen will und kann. Wie gut das gelingt, zeigte sich durch eine Auszeichnung bei der Daten-Challenge der Agora Digitale Transformation. Der erste Platz in der Kategorie &bdquo;Beste Kommunikation und Visualisierung&ldquo; für das Projekt &bdquo;Die Vielfalt der Worte&ldquo; würdigt die Arbeit der Informationsstelle.<br><br>Gefördert von der Senatskanzlei Berlin",
+          link: "https://odis-berlin.de",
+          btnText: "Zur Webseite",
+          img: {
+            src: "assets/05-PublicData/TSB-Microsite-2026-PublicData-01.webp",
+            alt: "Outline-Illustration einer abstrahierten Stadtteilkarte, die verschiedene Datensätze der ODIS symbolisieren: eine Frau in einem Swimming Pool; eine zerfließende Uhr auf einer Wartebank; ein Sparschwein; ein Dieb auf einem Fahrrad; Berge von Geld; ein Defibrillator; verschiedene Sportbälle; eine Person im Rollstuhl vor einer Treppe; mehrere Fahrzeuge zwischen Ampeln, Verkehrsschildern und dem Fernsehturm; Solarpaneele.",
             copyright: "Illustration: Axel Pfaender",
+          },
+        },
+        {
+          id: "publicData2",
+          title: "Data Hub Berlin",
+          paragraph:
+            "Daten gibt es in Berlins Verwaltung reichlich. Doch sie über Behörden und Fachbereiche hinweg nutzbar zu machen, ist oft aufwendig. Der Data Hub Berlin Prototyp soll das ändern. Nach einem Jahr Testbetrieb hat der Senat beschlossen, die Plattform als dauerhafte Infrastruktur zu etablieren. 2026 erprobten wir gemeinsam mit der Berliner Verwaltung knapp 10 Anwendungsfälle. Sie zeigen, wie sich Daten besser verknüpfen und für die tägliche Arbeit nutzen lassen.<br><br>Eine Maßnahme der Smart City Strategie Gemeinsam Digital: Berlin und gefördert von der Senatskanzlei Berlin",
+          link: "https://data-hub.berlin",
+          btnText: "Zur Webseite",
+          img: {
+            src: "assets/05-PublicData/TSB-Microsite-2026-PublicData-02.webp",
+            alt: "Laptop und Smartphone mit der Website „Data Hub Berlin“, auf der bunte Würfel-Illustrationen zu sehen sind.",
+          },
+        },
+        {
+          id: "publicData3",
+          title: "Deine emotionale Stadt",
+          paragraph:
+            "Manche Orte fühlen sich einfach anders an: Die überfüllte U-Bahn zur Rushhour macht etwas mit einem, ein stiller Moment im Park etwas ganz anderes. Diese Gefühle &ndash; Stress, Freude, Einsamkeit oder Energie &ndash; will die App &bdquo;Citizen Scientist&ldquo; sichtbar machen. Wer teilnimmt, wird eine Woche lang dreimal täglich nach seiner Stimmung gefragt. Die ODIS machte daraus eine Karte der Berliner Gefühlslage. Wer mitmacht, bleibt anonym. Die Karte zeigt nur Muster, keine einzelnen Menschen oder Orte.<br><br>In Zusammenarbeit mit Charité Berlin, Humboldt-Universität zu Berlin, Futurium, Interdisziplinäres Forum Neurourbanistik e.&nbsp;V.",
+          link: "https://deine-emotionale-stadt.odis-berlin.de/",
+          btnText: "Zur Karte",
+          img: {
+            src: "assets/05-PublicData/TSB-Microsite-2026-PublicData-03.webp",
+            alt: "Laptop und Smartphone mit der Anwendung „Deine emotionale Stadt“: Eine Berlin-Karte zeigt in gelben Sechsecken, wo Menschen Freude empfinden.",
+          },
+        },
+      ],
+    },
+    {
+      id: "resilienz",
+      title: "Resilienz",
+      navTitle: "Resilienz",
+      text: "Wie widerstandsfähig ist eine Stadt, wenn Strom oder Netz einmal ausfallen? Ein mehrtägiger Stromausfall in Steglitz-Zehlendorf hat gezeigt, wie schnell diese Frage vom Gedankenspiel zur Realität wird. Wir arbeiten an digitalen Systemen, die auch dann noch funktionieren, wenn sonst nichts mehr geht: von krisenfesten Kommunikationsnetzen bis zu Werkzeugen gegen Starkregen und Hochwasser.",
+      projects: [
+        {
+          id: "resilienz1",
+          title: "Kiezbox 2.0",
+          paragraph:
+            "Anfang 2026 legte ein Anschlag auf eine Kabelbrücke in Steglitz-Zehlendorf den Südwesten Berlins lahm, über 45.000 Haushalte blieben bei Minusgraden fast viereinhalb Tage ohne Strom. Für solche Lagen ist die Kiezbox gedacht: Im Alltag unterstützt sie Bürger:innen bei Präventionsmaßnahmen und Selbsthilfe, im Krisenfall wird daraus ein stromautarkes Notfall-WLAN. Der Ausfall gab dem Konzept ungeplante Aktualität. Die Expert:innenkommission des Regierenden Bürgermeisters, Kai Wegner, empfiehlt in ihrem Positionspapier &bdquo;Resilienz in Berlin&ldquo; seither, die Kiezbox zu einem flächendeckenden Kommunikationsnetz auszubauen.<br><br>Eine Pilotmaßnahme der Smart City Strategie Gemeinsam Digital: Berlin und gefördert von der Senatskanzlei Berlin",
+          link: "https://www.technologiestiftung-berlin.de/projekte/kiezbox-2",
+          btnText: "Zum Projekt",
+          img: {
+            src: "assets/06-Resilienz/TSB-Microsite-2026-Resilienz-01.webp",
+            alt: "Julia Zimmermann steht mit drei Mitgliedern der Berliner Feuerwehr auf der Dachterrasse der Technologiestiftung Berlin, im Vordergrund die Kiezbox.",
+            // TODO credit: "wird in Korrekturschleife ergänzt"
+          },
+        },
+        {
+          id: "resilienz2",
+          title: "SmartWater",
+          subtitle: "Drei Werkzeuge für die Schwammstadt Berlin",
+          paragraph:
+            "Wenn Starkregen Straßen überflutet und Hitzewellen die Stadt aufheizen, braucht Berlin neue Wege im Umgang mit Wasser. Im Projekt SmartWater haben wir dafür drei Werkzeuge für die Pilotgebiete Pankow und Friedrichshain-Kreuzberg entwickelt. Sie helfen bei der Planung blau-grüner Infrastruktur, machen Regenwassermanagement spielerisch erlebbar und informieren über individuelle Hochwasserrisiken. Seit 2026 sind alle drei Anwendungen im Einsatz.<br><br>Eine Pilotmaßnahme der Smart City Strategie Gemeinsam Digital: Berlin und gefördert von der Senatskanzlei Berlin",
+          link: "https://www.technologiestiftung-berlin.de/projekte/smartwater",
+          btnText: "Zum Projekt",
+          img: {
+            src: "assets/06-Resilienz/TSB-Microsite-2026-Resilienz-02.webp",
+            alt: "Laptop und zwei Smartphones mit Anwendungen: SmartWater BGI-Planer mit Karte, Hochwasser-Infoportal und das Spiel „Schwammtastisch“.",
           },
         },
       ],
@@ -266,45 +347,31 @@ const content = {
       id: "neueTechnologien",
       title: "Neue Technologien",
       navTitle: "Neue Technologien",
-      text: "Neue Technologien sind ein zentraler Treiber für Innovation &ndash; und damit für wirtschaftliche Dynamik, gesellschaftlichen Wandel und die Zukunft unserer Stadt. Ob bei der Frage nach technologischer Souveränität oder nach dem richtigen Ökosystem für Innovation: Mit unseren wissenschaftlichen Studien unterstützen wir evidenzbasierte Entscheidungen in Politik und Verwaltung.",
+      text: "Berlin will Innovationsstandort Nummer eins in Europa werden und hat im Juni 2026 mit der Deep Tech Berlin Agenda einen auf zehn Jahre angelegten Rahmen für Zukunftstechnologien vorgelegt, von Künstlicher Intelligenz bis Quantencomputing. Die Technologiestiftung zeigt mit Daten und Analysen, wo Berlins Innovationskraft heute steht und was ihr noch fehlt.",
       projects: [
         {
           id: "neueTechnologien1",
-          title: "Innovationserhebung Berlin",
+          title: "Drei Studien für Berlins Deep Tech Agenda",
           paragraph:
-            "Die Innovationserhebung Berlin (Innovationsverhalten der Berliner Wirtschaft) beleuchtet seit 2013 jährlich die Forschungs- und Innovationsaktivitäten der Berliner Wirtschaft und verrät damit einiges über die Unternehmen der Hauptstadt: Erstmals gab die Erhebung auch Einblick in die systematische Nutzung von Daten durch Berliner Unternehmen. Die Zahlen zeigen: Die Berliner Wirtschaft erkennt zunehmend die Bedeutung datenbasierter Prozesse und Produkte &ndash; und nutzt sie systematischer als im Bundesvergleich.",
-          link: "https://innovationsdaten.ts.berlin/",
+            "Wie lässt sich Berlins Technologiestandort gezielt weiterentwickeln? Drei Studien liefern dafür wissenschaftliche Grundlagen, die auf unterschiedliche Weise in die Deep Tech Agenda eingeflossen sind. Die Innovationserhebung untersucht den KI-Einsatz in Berliner Unternehmen, eine Studie zur Mikroelektronik identifiziert Wachstumschancen und ein neues Reifegradmodell hilft dabei, die Förderung unterschiedlicher Innovationsökosysteme bedarfsgerecht auszurichten.<br><br>Gefördert von der Senatsverwaltung für Wirtschaft, Energie und Betriebe",
+          link: "https://www.technologiestiftung-berlin.de/downloads",
+          btnText: "Zu den Studien",
           img: {
-            src: "assets/04-NeueTechnologien/TSB-Jahresbericht-2025-NeueTechnologien-01.webp",
-            alt: "Ein Smartphone, das die Website der Innovationserhebung 2026 zeigt.",
-          },
-        },
-      ],
-    },
-    {
-      id: "bildung",
-      title: "Wissenschaft & Bildung",
-      navTitle: "Wissenschaft & Bildung",
-      text: "Digitale Fähigkeiten entstehen nicht allein im Klassenzimmer &ndash; sie wachsen dort, wo Menschen Technik anfassen, Fragen stellen und gemeinsam nach Lösungen suchen. Seit vielen Jahren arbeiten wir eng mit Hochschulen, Wissenschaft und rbb24 Inforadio in Berlin zusammen.",
-      projects: [
-        {
-          id: "bildung1",
-          title: "25 Jahre Wissenschaft zum Anfassen",
-          paragraph:
-            "Die Berliner Wissenschaftslandschaft ist traditionell stark und vielfältig aufgestellt &ndash; von exzellenter Grundlagenforschung bis hin zu praktischer Anwendung. Aber wie kommt Wissenschaft in die Stadtgesellschaft? Die Technologiestiftung Berlin unterstützt seit 2001 die Initiative der Berliner Wissenschaftseinrichtungen, in der „Langen Nacht der Wissenschaften“ ihre Türen für die Berliner:innen zu öffnen und Einblicke in ihre faszinierende Welt zu geben. 2026 haben wir das 25-jährige Jubiläum dieses größten deutschen Wissenschaftsfestivals mit mehr als 36.000 Besuchenden gefeiert und sind stolz, sowohl durch die Mitarbeit im Vorstand als auch mit der Präsentation unserer Kiezbox auf dem TU-Gelände daran mitgewirkt zu haben.",
-          img: {
-            src: "assets/05-Bildung/TSB-Jahresbericht-2025-Bildung-01.webp",
-            alt: "Stand der Technologiestiftung Berlin während der Langen Nacht der Wissenschaften. Auf dem Tisch steht die Kiezbox und ein Screen, dahinter stehen drei Mitarbeitende und grüßen in die Kamera.",
+            src: "assets/07-NeueTechnologien/TSB-Microsite-2026-NeueTechnologien-01.webp",
+            alt: "Aufgeschlagene Publikation mit Text und Diagrammen.",
           },
         },
         {
-          id: "bildung2",
-          title: "Wissenschaft im Gespräch mit der Stadt",
+          id: "neueTechnologien2",
+          title: "Unternehmensdatenbank",
           paragraph:
-            "Forschung wird greifbar, wenn sie nicht hinter verschlossenen Türen bleibt. Ob nachhaltige Digitalisierung, das Verhalten von Tieren oder die Suche nach neuen Lebensräumen im All &ndash; im Forum Wissenswerte werden aktuelle Forschungsthemen lebendig. Gemeinsam mit rbb24 Inforadio bringen wir seit 2001 Wissenschaftler:innen auf die Bühne, die ihr Wissen teilen und mit dem Publikum ins Gespräch kommen. Die Diskussionen sind auch online verfügbar &ndash; so wird Wissenschaft weit über den Veranstaltungsraum hinaus zugänglich.",
+            "Wer in der Verwaltung wissen will, wie es um ein Berliner Unternehmen steht, sucht bislang in mehreren Registern, etwa im Handelsregister oder im Gewerberegister. Die Einträge sind oft so alt wie die Unternehmen selbst. Die neue Unternehmensdatenbank soll diese Informationen bündeln, anreichern, aktualisieren und in den Data Hub Berlin Prototyp integrieren. Anschließend können Verwaltungsmitarbeitende die Daten selbstständig über ein Dashboard explorieren. Eingeordnet wird nach den amtlichen Wirtschaftszweigen, den Berliner Clustern und den Innovationsökosystemen des Reifegradmodells.<br><br>Gefördert von der Senatsverwaltung für Wirtschaft, Energie und Betriebe",
+          link: "https://www.technologiestiftung-berlin.de/projekte/unternehmensdatenbank-fuer-berlin",
+          btnText: "Zum Projekt",
           img: {
-            src: "assets/05-Bildung/TSB-Jahresbericht-2025-Bildung-02.webp",
-            alt: "Vier Menschen mit Mikrofonen an Stehtischen, im Vordergrund sitzende Menschen, die der Diskussion zuhören.",
+            src: "assets/07-NeueTechnologien/TSB-Microsite-2026-NeueTechnologien-02.webp",
+            alt: "Symbolbild: Lächelnde Frau mit Brille sitzt an einem Laptop in einem Büro mit Haftnotizen an der Wand.",
+            copyright: "Foto: Vitaly Gariev / Unsplash",
           },
         },
       ],
@@ -313,106 +380,110 @@ const content = {
       id: "kultur",
       title: "Kultur",
       navTitle: "Kultur",
-      text: "Der digitale Wandel verändert auch die Arbeit hinter den Kulissen: Kulturinstitutionen professionalisieren ihre IT, teilen Wissen spartenübergreifend und erproben gemeinsame Infrastrukturen von kollaborativen Plattformen bis zu barrierefreien Online-Angeboten. Das erfordert neue Formate, nachhaltige Strukturen und langfristig andere Arbeitsweisen. Unsere Angebote vermitteln Digitalkompetenzen, fördern Erfahrungsaustausch und schaffen Strukturen, die Berlins Kulturszene handlungsfähig und für alle zugänglich halten.",
+      text: "Wie hält eine Kulturszene ihre digitale Infrastruktur aufrecht, wenn Fördermittel schrumpfen? Im Beteiligungsprozess der Berliner Kulturkonferenz für ein Kulturfördergesetz koordinieren wir die Fachgruppe Digitalität. Daneben unterstützen wir Kultureinrichtungen dabei, mit weniger Ressourcen digital handlungsfähig zu bleiben, von einer gemeinsamen IT-Anlaufstelle bis zu einem Tool, das weiße Flecken auf der kulturellen Landkarte sichtbarer macht.",
       projects: [
         {
           id: "kultur1",
           title: "kulturBdigital",
           paragraph:
-            "Mit kulturBdigital bieten wir ein zentrales Netzwerk für alles Digitale in Berlins Kulturszene. Hier begegnen sich Akteur:innen aus allen Sparten: vom großen Museum bis zum freien Theater-Kollektiv, von der Bibliothek bis zur kleinen Bezirksgalerie. Das Ziel ist, Wissen zu teilen und weiterzutragen: von digitalen Arbeitsprozessen bis zu Barrierefreiheit, KI-Tools und nachhaltiger Infrastruktur. Mit Workshops, Leitfäden, Netzwerktreffen und der Jahreskonferenz schaffen wir Räume, in denen erprobte Ansätze zirkulieren und neue Lösungen entstehen.<br><br>Eine Kooperation der Technologiestiftung Berlin und der Senatsverwaltung für Kultur und Gesellschaftlichen Zusammenhalt",
+            "kulturBdigital vernetzt Berlins Kulturbetriebe und die Freie Szene rund um alles, was mit Digitalisierung zu tun hat, vom Datenschutz-Leitfaden bis zur gemeinsamen IT-Infrastruktur. 2026 wurde daraus auch kulturpolitisches Engagement: kulturBdigital koordiniert im Beteiligungsprozess zu einem Berliner Kulturfördergesetz die Fachgruppe Digitalität. Erste Empfehlungen erschienen im Februar 2026 in einem gemeinsamen Reader aller 15 Fachgruppen.<br><br>Eine Kooperation der Technologiestiftung Berlin und der Senatsverwaltung für Kultur und Gesellschaftlichen Zusammenhalt",
           link: "https://kultur-b-digital.de",
+          btnText: "Zur Webseite",
           img: {
-            src: "assets/06-Kultur/TSB-Jahresbericht-2024-Kultur-01.webp",
+            src: "assets/08-Kultur/TSB-Microsite-2026-Kultur-01.webp",
             alt: "Eine unscharfe Menschenmenge während der Konferenz, ein Neonschriftzug von kulturBdigital im Hintergrund.",
             copyright: "Foto: Gregor Fischer",
           },
         },
-      ],
-    },
-    {
-      id: "prototyping",
-      title: "Prototyping",
-      navTitle: "Prototyping",
-      text: "Mit Menschen für Menschen digitale Lösungen entwickeln, die direkt ausprobiert werden können: So leben wir Prototyping. Mit unseren zielgruppengerechten KI-Tools und interaktiven Stadtkarten holen wir das Berlin der Zukunft schon heute in eine reale Testumgebung. Unser Anspruch: Offene Daten und offenen Code zu nutzen, damit unsere Lösungen auch über die Grenzen Berlins hinaus genutzt werden können.",
-      projects: [
         {
-          id: "prototyping1",
-          title: "BärGPT",
+          id: "kultur2",
+          title: "Shared IT-Services",
           paragraph:
-            "Anfragen von Bürger:innen beantworten, Protokolle schreiben oder Berichte prüfen: Viele Routineaufgaben im Verwaltungsalltag sind zeitaufwändig &ndash; und lassen sich mit Künstlicher Intelligenz (KI) effizienter gestalten. Vorhang auf für: BärGPT. Der erste landeseigene KI-Assistent für die Berliner Verwaltung verbindet fortschrittliche Sprachfähigkeiten mit geprüften Verwaltungsinformationen &ndash; und das sicher und datenschutzkonform. Mit dem  Start von BärGPT Ende 2026 und dem großen Andrang an freiwilligen Testenden ab Stunde eins wird klar: KI und Verwaltung, das gehört zusammen.<br><br>Gefördert von der Senatskanzlei Berlin",
-          link: "https://www.baergpt.berlin/",
+            "Viele Kultureinrichtungen betreiben ihre digitale Ausstattung ohne eigenes Fachpersonal und neben dem eigentlichen Kulturbetrieb. Im Auftrag der Senatsverwaltung für Kultur und Gesellschaftlichen Zusammenhalt erprobte die Technologiestiftung im Pilotprojekt Shared IT-Services eine gemeinsame Servicestelle, mit über 90 befragten und 10 testenden Einrichtungen. Das Ziel: ein Modell, von dem möglichst viele profitieren.",
+          link: "https://www.technologiestiftung-berlin.de/projekte/shared-it-services-erprobung-einer-zentralen-servicestelle-fuer-die-kultur",
+          btnText: "Zum Projekt",
           img: {
-            src: "assets/07-Prototyping/TSB-Jahresbericht-2025-Prototyping-01.webp",
-            alt: "Laptop und Smartphone, welche die Anwendung BärGPT zeigen.",
-            mobileSrc:
-              "assets/07-Prototyping/TSB-Jahresbericht-2025-Prototyping-01-mobile.webp",
+            src: "assets/08-Kultur/TSB-Microsite-2026-Kultur-02.webp",
+            alt: "Das fünfköpfige Team der Shared IT-Services steht auf einer Außentreppe.",
+            copyright: "Foto: Valentin Paster",
           },
         },
         {
-          id: "prototyping2",
-          title: "Fairgnügen",
+          id: "kultur3",
+          title: "Berliner Kulturkataster",
           paragraph:
-            "Von Kultur über Sport bis Bildung: Berlin bietet viel &ndash; und das auch vergünstigt oder sogar kostenfrei. Für die über 700.000 Berliner:innen, die Sozialleistungen beziehen, wird das Angebot jetzt noch übersichtlicher: Mit Fairgnügen! Auf der interaktiven Karte lassen sich über 400 kostenfreie oder vergünstigte Angebote schnell finden, filtern und als Favoriten speichern. In Kooperation mit der Senatsverwaltung für Soziales, Gleichstellung, Integration, Vielfalt und Antidiskriminierung (SenASGIVA).<br><br>Gefördert von der Senatskanzlei Berlin",
-          link: "https://fairgnuegen.berlin.de/",
+            "Räume für Kunst und Kultur sind in Berlin knapp und vielerorts gefährdet. Das Kulturkataster macht die kulturelle Vielfalt der Stadt erstmals systematisch sichtbar: über 2.800 Kulturorte, auffindbar nach Bezirk und Kategorie. So entsteht die Datengrundlage, um Kulturräume zu planen und zu schützen. Neu ist eine Umfrage zum Gefährdungsstatus eines Kulturorts &ndash; die Auswertung zeigt zukünftig der Filter &bdquo;Kulturindex&ldquo;. Um Kulturortbetreibenden und der Redaktion die Pflege zu ermöglichen, hat das Kulturkataster zudem ein umfangreiches Content-Management-System erhalten. Und weil der Code offen liegt, kann jede Stadt die Idee einfach übernehmen.<br><br>Im Auftrag von: Kulturraum Berlin gGmbH",
+          link: "https://kulturkataster.berlin/de/map",
+          btnText: "Zur Webseite",
           img: {
-            src: "assets/07-Prototyping/TSB-Jahresbericht-2025-Prototyping-02.webp",
-            alt: "Laptop und Smartphone, welche die Anwendung Fairgnügen zeigen.",
-            mobileSrc:
-              "assets/07-Prototyping/TSB-Jahresbericht-2025-Prototyping-02-mobile.webp",
-          },
-        },
-        {
-          id: "prototyping3",
-          title: "Gieß den Kiez",
-          paragraph:
-            "Städte stehen vor ähnlichen Herausforderungen &ndash; warum also nicht voneinander lernen? Bestes Beispiel ist unser Publikumsliebling Gieß den Kiez: Mit der interaktiven Karte können engagierte Nachbar:innen erkennen, welche Bäume gerade Durst haben, ihre Wasserspenden eintragen und mit anderen Gießenden in Kontakt treten. Dieses Jahr feiert Gieß den Kiez fünfjähriges Jubiläum und ist dank offenem Quellcode auch in fünf weiteren internationalen Städten angekommen. Daten zu Stadtbäumen + eine gießfreudige Nachbarschaft = Erfolgsrezept!<br><br>Gefördert von der Senatskanzlei Berlin",
-          link: "https://giessdenkiez.de",
-          img: {
-            src: "assets/07-Prototyping/TSB-Jahresbericht-2025-Prototyping-03.webp",
-            alt: "Laptop und Smartphone, welche die Anwendung Gieß den Kiez zeigen.",
-            mobileSrc:
-              "assets/07-Prototyping/TSB-Jahresbericht-2025-Prototyping-03-mobile.webp",
-          },
-        },
-        {
-          id: "prototyping4",
-          title: "Klimadashboard Friedrichshain-Kreuzberg",
-          paragraph:
-            "Klimadaten, aber lokal und verständlich: Dafür liefert das Klimadashboard Friedrichshain-Kreuzberg eine erste Designstudie. Wo genau entstehen Treibhausgasemissionen? Was tut der Bezirk für die Klimaneutralität bis 2045? Wie wirkt sich Klimawandel schon heute aus? Das Klimateam vom Bezirk Friedrichshain-Kreuzberg und sein Dashboard beweisen: Konzepte und Maßnahmenpläne müssen nicht in der Schublade verschwinden.<br><br>Gefördert von der Senatskanzlei Berlin",
-          link: "https://www.klimadashboard-xhain.de/",
-          img: {
-            src: "assets/07-Prototyping/TSB-Jahresbericht-2025-Prototyping-04.webp",
-            alt: "Laptop und Smartphone, welche die Anwendung Klimadashboard Friedrichshain-Kreuzberg zeigen.",
-            mobileSrc:
-              "assets/07-Prototyping/TSB-Jahresbericht-2025-Prototyping-04-mobile.webp",
+            src: "assets/08-Kultur/TSB-Microsite-2026-Kultur-03.webp",
+            alt: "Laptop und Smartphone mit einer Kulturorte-Karte für Berlin, mit Filtern nach Bezirken und Kategorien.",
           },
         },
       ],
     },
     {
-      id: "weitereAktivitaeten",
-      title: "Weitere Aktivitäten",
-      navTitle: "Weiteres",
-      text: "Raum für Forschung, Unternehmertum und technologischen Fortschritt: Das alles ist Berlin. Auch 2026 begleiten wir diese Entwicklung. Unsere Aktivitäten reichen von der Förderung exzellenter Forschung in der Röntgenphysik bis zur Mitwirkung an einem der wichtigsten Innovationspreise der Hauptstadtregion.",
+      id: "bildung",
+      title: "Bildung & Wissenschaft",
+      navTitle: "Bildung & Wissenschaft",
+      text: "Künstliche Intelligenz verändert, wie wir lernen und Wissen bewerten. Zugleich wächst die Bedeutung wissenschaftlicher Erkenntnisse in einer von Desinformation geprägten Öffentlichkeit. Wir setzen uns dafür ein, dass Menschen Forschung verstehen und digitale Technologien selbstbestimmt nutzen können.",
       projects: [
         {
-          id: "weitereAktivitaeten1",
-          title: "Innovationspreis Berlin-Brandenburg",
+          id: "bildung1",
+          title: "Wissenschaft im Gespräch",
           paragraph:
-            "Seit mehr als 40 Jahren werden herausragende Ideen und Innovationen aus der Hauptstadtregion mit dem Innovationspreis Berlin-Brandenburg ausgezeichnet. Die Technologiestiftung unterstützt den Preis bereits seit ihrer Gründung 1994. Auch dieses Jahr wurden fünf Berliner Projekte mit insgesamt 75.000 Euro prämiert, um ihre zukunftsweisenden Leistungen zu würdigen.",
+            "Was hat die Forschung zu den Fragen unserer Zeit zu sagen? Die Technologiestiftung bringt wissenschaftliche Erkenntnisse ins öffentliche Gespräch. 2026 diskutierten Fachleute bei zwei Symposien über den verantwortungsvollen Einsatz von Künstlicher Intelligenz. Bei Update Wissenschaft und Einfach Wissen kamen Forschende mit dem Publikum ins Gespräch, auf der Bühne oder direkt in Schulen oder Bibliotheken. Viele der Gespräche sind als Podcast zu hören.<br><br>In Kooperation mit rbb24 Inforadio",
+          link: "https://www.technologiestiftung-berlin.de/veranstaltungen",
+          btnText: "Unsere Veranstaltungen",
           img: {
-            src: "assets/08-Weiteres/TSB-Jahresbericht-2024-Weiteres-01.webp",
-            alt: "Beleuchtete 3D-Schriftzug mit dem Hashtag Innopreis in einem abgedunkelten Foyer.",
-            copyright: "Foto: Benjamin Maltry",
+            src: "assets/09-Bildung/TSB-Microsite-2026-Bildung-01.webp",
+            alt: "Vier Menschen auf der Bühne bei der Podiumsdiskussion beim „Symposium Demokratische KI“, im Hintergrund ein Screen mit dem Thema „Demokratische KI als Standortfaktor“, im Vordergrund das Publikum.",
+            copyright: "Foto: Marie Liebscher",
           },
         },
         {
-          id: "weitereAktivitaeten2",
-          title: "Stiftungsprofessur &bdquo;Analytische Röntgenphysik&ldquo;",
+          id: "bildung2",
+          title: "Lange Nacht der Wissenschaften",
           paragraph:
-            "Die Stiftung Analytische Röntgenphysik wird von 13 Stifter:innen getragen, zumeist kleine und mittlere Unternehmen aus der Röntgenanalytik-Branche. Seit 2009 bekleidet Prof. Birgit Kanngießer eine Stiftungsprofessur an der Technischen Universität Berlin (TU Berlin), deren Finanzierung ab 2012 durch die Stiftung ermöglicht wurde. In der aktuellen Förderperiode von 2021 bis 2026 werden jährlich weitere 45.000 € sowie 96.300 € an Sonderzuwendungen bereitgestellt, sodass der TU Berlin am Institut für Physik und Astronomie über die gesamte Laufzeit rund 1,25 Millionen € für die Forschung im Bereich kurzwelliger Strahlung zufließen. Die Technologiestiftung Berlin als Treuhänderin unterstützt die Stiftung ohne Kosten.",
+            "Wer wissen will, ob der Keller beim nächsten Starkregen vollläuft, bekam bei der Langen Nacht der Wissenschaften eine Antwort für die eigene Postleitzahl. Am 6. Juni zeigte die Technologiestiftung wissbegierigen Besucher:innen in Adlershof das Hochwasser-Infoportal, seit Mai offizieller Bürger:innen-Service des Landes Berlin. Gleich daneben beantwortete die Berliner Erfrischungskarte eine andere drängende Frage, nämlich wo es in der Stadt noch Schatten gibt. Bei den gegenwärtigen Hitzerekorden war genau das an diesem Abend besonders gefragt.",
           img: {
-            src: "assets/08-Weiteres/TSB-Jahresbericht-2024-Weiteres-03.webp",
+            src: "assets/09-Bildung/TSB-Microsite-2026-Bildung-02.webp",
+            // TODO: alt text in the PDF is the 2025 one – the 2026 photo shows a wooden pavilion, please check
+            alt: "Stand der Technologiestiftung Berlin während der Langen Nacht der Wissenschaften. Auf dem Tisch steht die Kiezbox und ein Screen, dahinter stehen drei Mitarbeitende und grüßen in die Kamera.",
+          },
+        },
+        {
+          id: "bildung3",
+          title: "AzuKi",
+          subtitle:
+            "KI hilft bei der Suche nach dem passenden Ausbildungsberuf",
+          paragraph:
+            "Was kann ich gut? Und welcher Beruf passt eigentlich zu mir? Bei diesen Fragen unterstützt AzuKi junge Menschen. Den KI-Assistenten hat das CityLAB gemeinsam mit JOBLINGE e.&nbsp;V. und Jugendlichen entwickelt. Statt eines leeren Chatfensters führt AzuKi mit gezielten Fragen durch die Berufsorientierung und schlägt passende Ausbildungsberufe vor. Dabei berücksichtigt die Anwendung persönliche Stärken und Interessen.<br><br>In Kooperation mit JOBLINGE e.&nbsp;V. und gefördert vom Bundesministerium für Arbeit und Soziales",
+          link: "https://www.technologiestiftung-berlin.de/projekte/azuki-dein-ausbildungsassistent",
+          btnText: "Zum Projekt",
+          img: {
+            src: "assets/09-Bildung/TSB-Microsite-2026-Bildung-03.webp",
+            alt: "Person hält ein Smartphone mit der AzuKi-App: „Finde eine Ausbildung, die zu dir passt“.",
+          },
+        },
+        {
+          id: "bildung4",
+          title: "Hacking Innovation Bias",
+          paragraph:
+            "Technik ist nicht neutral, das zeigen Studierende im TU-Seminar &bdquo;Hacking Innovation Bias&ldquo; ganz handfest. Mit Bauteilen aus der Hacking Box bauen sie kritische Artefakte, die Geschlechterstereotype in Forschung und Technik hinterfragen und zum Diskurs einladen. 2026 kamen wieder neue Prototypen dazu. Einige liefen bereits bei der Langen Nacht der Wissenschaften vor Publikum. Eine Auswahl aus mehreren Semestern wurde dieses Jahr auch beim Open Hardware Summit in Berlin gezeigt.",
+          img: {
+            src: "assets/09-Bildung/TSB-Microsite-2026-Bildung-04.webp",
+            alt: "Frau setzt ein lasergeschnittenes Holzgehäuse zusammen, daneben liegen ein Mikrocontroller und Kabel.",
+            copyright: "Foto: Carolin Clausnitzer",
+          },
+        },
+        {
+          id: "bildung5",
+          title: "Stiftung Analytische Röntgenphysik",
+          paragraph:
+            "17 Jahre Licht auf kurze Wellen: Seit 2009 unterstützt eine eigene Stiftung, getragen von 13 Unternehmen aus der Röntgenanalytik-Branche, die Röntgenphysik an der Technischen Universität Berlin (TU Berlin). Die Technologiestiftung verwaltet sie als Treuhänderin. 2026 endet die laufende Förderperiode, die seit 2021 jährlich 45.000 Euro sowie zusätzlich 96.300 Euro an Sonderzuwendungen bereitstellte. Über die gesamte Laufzeit seit 2009 sind so rund 1,25 Millionen Euro in die Forschung zu kurzwelliger Strahlung am Institut für Physik und Astronomie geflossen.<br><br>Um diese Forschung auch in Zukunft an der TU sichern zu können, führen wir Gespräche mit dem Universitätspräsidium und potenziellen Stifter:innen.",
+          img: {
+            src: "assets/09-Bildung/TSB-Microsite-2026-Bildung-05.webp",
             alt: "Blick auf das Hauptgebäude der Technischen Universität Berlin.",
             copyright: "Foto: Oana Popa-Costea",
           },
@@ -422,17 +493,18 @@ const content = {
   ],
   people: {
     title: "Stimmen aus der Stiftung",
-    subtitle: "Was wünschst du dir für die Zukunft der Technologiestiftung?",
+    subtitle: "Welche Frage aus 2026 nimmst du mit ins nächste Jahr?",
     content: [
       {
         id: "person_1",
-        name: "Julia Zimmermann",
-        position: "Bereichsleitung Digital Services",
+        name: "Nicolas Zimmer",
+        position: "Vorstandsvorsitzender der Technologiestiftung",
         intro:
-          "Eine menschengerechte Digitalisierung stellt die Bedürfnisse der Anwender:innen in den Mittelpunkt &ndash; nur so entstehen Lösungen, die verständlich, zugänglich und wirklich nutzbar sind.",
+          "Wie bauen wir künftig Prototypen, wenn sich die Werkzeuge gerade neu erfinden? Was braucht zukunftsfeste öffentliche Infrastruktur, wenn geopolitische Spannungen und Cyberrisiken weiter wachsen?",
         img: {
-          src: "assets/09-Stimmen/TSB-Jahresbericht-2025-Stimmen-01-Julia.webp",
-          alt: "Porträt von Julia",
+          // TODO: no Stimmen portrait in the handover – Vorwort portrait reused
+          src: "assets/01-Vorwort/TSB-Microsite-2026-Vorwort-01-Nicolas_Zimmer.webp",
+          alt: "Porträt von Nicolas",
         },
       },
       {
@@ -440,65 +512,76 @@ const content = {
         name: "Dr. Benjamin Seibel",
         position: "Abteilungsleitung CityLAB Berlin",
         intro:
-          "Wir wollen den digitalen Wandel greifbar machen, damit Menschen verstehen, was sich verändert, und sich als handlungsfähig erleben.",
+          "Wie gestalten wir die technischen und organisatorischen Rahmenbedingungen, unter denen Menschen und Maschinen zukünftig so kooperieren, dass die jeweiligen Stärken zur Geltung kommen und Risiken kontrollierbar bleiben?",
         img: {
-          src: "assets/09-Stimmen/TSB-Jahresbericht-2025-Stimmen-02-Ben.webp",
+          src: "assets/10-Stimmen/TSB-Microsite-2026-Stimmen-Ben.webp",
           alt: "Porträt von Ben",
         },
       },
       {
         id: "person_3",
-        name: "Nicolas Zimmer",
-        position: "Vorstandsvorsitzender der Technologiestiftung",
+        name: "Annette Kleffel",
+        position: "Abteilungsleitung Kultur & Bildung",
         intro:
-          "Digitalisierung kommt in der Gesellschaft an, wenn Menschen Vertrauen in digitale Lösungen haben können. Nur wenn klar ist, was mit Daten geschieht, entsteht Selbstbestimmung statt Fremdbestimmung.",
+          "Wie verteilen wir knappe Ressourcen eines geteilten IT-Service fair und bedarfsgerecht &ndash; und stärken dabei die digitale Eigenständigkeit der Kultureinrichtungen, statt neue Abhängigkeiten zu schaffen?",
         img: {
-          src: "assets/09-Stimmen/TSB-Jahresbericht-2025-Stimmen-03-Nico.webp",
-          alt: "Porträt von Nico",
+          src: "assets/10-Stimmen/TSB-Microsite-2026-Stimmen-Annette.webp",
+          alt: "Porträt von Annette",
         },
       },
       {
         id: "person_4",
-        name: "Lisa Stubert",
-        position: "Bereichsleitung Public Data",
+        name: "Anna Mehrländer",
+        position: "Produkt Managerin",
         intro:
-          "Wir wollen praxisnah erproben, welche Mehrwerte sich in offenen Daten verstecken und wer am Ende wirklich davon profitiert.",
+          "Wie bleibt Verantwortung beim Menschen, wenn BärGPT mehr Arbeit übernimmt? Ich will herausfinden, wie wir das Urteil der Mitarbeitenden stärken, statt ersetzen.",
         img: {
-          src: "assets/09-Stimmen/TSB-Jahresbericht-2025-Stimmen-04-Lisa.webp",
-          alt: "Porträt von Lisa",
+          src: "assets/10-Stimmen/TSB-Microsite-2026-Stimmen-Anna.webp",
+          alt: "Porträt von Anna",
         },
       },
       {
         id: "person_5",
-        name: "Silvia Faulstich",
-        position: "Bereichsleitung Kultur",
+        name: "Jesse Oesterling",
+        position: "Bereichsleitung Personal",
         intro:
-          "Digitalisierung ist nie Selbstzweck &ndash; sie soll Kultur sichtbar, zugänglich und erlebbar machen und damit neue Formen der Teilhabe ermöglichen.",
+          "Welche Voraussetzungen benötigt die Stiftung, damit sich unsere Lösungen unabhängig von klassischer Projektfinanzierung langfristig in der Praxis etablieren?",
         img: {
-          src: "assets/09-Stimmen/TSB-Jahresbericht-2025-Stimmen-05-Silvia.webp",
-          alt: "Porträt von Silvia",
+          src: "assets/10-Stimmen/TSB-Microsite-2026-Stimmen-Jesse.webp",
+          alt: "Porträt von Jesse",
         },
       },
       {
         id: "person_6",
-        name: "Edith Roßbach",
-        position: "Abteilungsleitung Zentrale Dienste",
+        name: "Kerstin Meyer",
+        position: "Teamleitung ökonomische Compliance",
         intro:
-          "Wir sind Brückenbauerinnen und Brückenbauer zwischen Wissenschaft, Wirtschaft, Stadtgesellschaft und Verwaltung &ndash; und sorgen dafür, dass Digitalisierung dort ankommt, wo sie gebraucht wird.",
+          "Wir fragen uns, wann die Vereinfachungen im Vergaberecht von Bund und Land bei uns ankommen; in welchem Maß wir tatsächlich entlastet werden und inwiefern wir als Bieterin davon profitieren können.",
         img: {
-          src: "assets/09-Stimmen/TSB-Jahresbericht-2025-Stimmen-06-Edith.webp",
-          alt: "Porträt von Edith",
+          src: "assets/10-Stimmen/TSB-Microsite-2026-Stimmen-Kerstin.webp",
+          alt: "Porträt von Kerstin",
         },
       },
       {
         id: "person_7",
-        name: "Victor Wichmann",
-        position: "Wissenschaftlicher Mitarbeiter",
+        name: "Anja Lüttmann",
+        position: "Bereichsleitung Smart City & Verwaltungsinnovation",
         intro:
-          "Technologische Souveränität ist ein großes Zukunftsthema für Europa. Wir analysieren, welchen Beitrag Berlin dazu leisten kann.",
+          "KI-Tools haben meinen Arbeitsalltag stark geprägt und ich handle immer noch aus, wie sich meine Rolle dadurch verändert. Spannender finde ich inzwischen aber die Frage, wie KI die Zusammenarbeit im Team und Führung verändert.",
         img: {
-          src: "assets/09-Stimmen/TSB-Jahresbericht-2025-Stimmen-07-Victor.webp",
-          alt: "Porträt von Victor",
+          src: "assets/10-Stimmen/TSB-Microsite-2026-Stimmen-Anja.webp",
+          alt: "Porträt von Anja",
+        },
+      },
+      {
+        id: "person_8",
+        name: "Julia Zimmermann",
+        position: "Abteilungsleitung Digital Services",
+        intro:
+          "Wie verbinden wir klimafreundliche Stadtplanung, robuste Infrastruktur und verständliche Kommunikation so, dass im Ernstfall niemand zurückbleibt und Selbsthilfe möglich wird?",
+        img: {
+          src: "assets/10-Stimmen/TSB-Microsite-2026-Stimmen-Julia.webp",
+          alt: "Porträt von Julia",
         },
       },
     ],
@@ -510,14 +593,14 @@ const content = {
       {
         title: "Jahresabschluss",
         content:
-          "Zu ihrer Arbeit stellt die Technologiestiftung Berlin jährlich einen Jahresabschluss auf, der von einer vom Kuratorium benannten Wirtschaftsprüfungsgesellschaft geprüft wird.<br><br>Der Jahresabschluss wird vorraussichtlich im Juni 2027 im Downloadbereich auf der Webseite der Technologiestiftung Berlin zur Verfügung gestellt.",
+          "Zu ihrer Arbeit stellt die Technologiestiftung Berlin jährlich einen Jahresabschluss auf, der von einer vom Kuratorium benannten Wirtschaftsprüfungsgesellschaft geprüft wird.<br><br>Der Jahresabschluss wird voraussichtlich im Juni 2027 im Downloadbereich auf der Webseite der Technologiestiftung Berlin zur Verfügung gestellt.",
         link: "https://www.technologiestiftung-berlin.de/downloads",
         btnText: "Zum Downloadbereich",
       },
       {
         title: "Auf dem Laufenden bleiben",
         content:
-          "Das Jahr 2026 war für die Technologiestiftung ein spannendes Jahr, in dem sie viele Projekte erfolgreich durchführen konnte. Gleichzeitig entwickelten sich neue Aufgaben und Projekte, die im Jahr 2027 realisiert werden.<br><br>Über die laufende Arbeit informiert der Blog und der monatlich erscheinende Newsletter, der allen Abonennt:innen kostenfrei zugeschickt wird.",
+          "Das Jahr 2026 war für die Technologiestiftung ein spannendes Jahr, in dem sie viele Projekte erfolgreich durchführen konnte. Gleichzeitig entwickelten sich neue Aufgaben und Projekte, die im Jahr 2027 realisiert werden.<br><br>Über die laufende Arbeit informiert der Blog und der monatlich erscheinende Newsletter, der allen Abonnent:innen kostenfrei zugeschickt wird.",
         link: "https://www.technologiestiftung-berlin.de/newsletter",
         btnText: "Zur Anmeldung",
       },
@@ -525,16 +608,16 @@ const content = {
     sub: "Wir danken unseren Förderpartner:innen",
     logos: [
       {
-        src: "assets/10-Logos/Logo-Senatskanzlei.webp",
+        src: "assets/11-Logos/Logo-Senatskanzlei.webp",
         alt: "Logo Regierender Bürgermeister von Berlin",
       },
       {
-        src: "assets/10-Logos/Logo-Sen_KuGZ.webp",
-        alt: "Logo Logo-Sen_KuGZ",
+        src: "assets/11-Logos/Logo-Sen_KuGZ.webp",
+        alt: "Logo Senatsverwaltung für Kultur und Gesellschaftlichen Zusammenhalt",
       },
       {
-        src: "assets/10-Logos/Logo-Sen_WiEnBe.webp",
-        alt: "Logo Logo-Sen_WiEnBe",
+        src: "assets/11-Logos/Logo-Sen_WiEnBe.webp",
+        alt: "Logo Senatsverwaltung für Wirtschaft, Energie und Betriebe",
       },
     ],
   },
@@ -542,32 +625,32 @@ const content = {
     title: "© 2026 Technologiestiftung Berlin",
     icons: [
       {
-        src: "assets/10-Logos/LinkedIn.svg",
+        src: "assets/11-Logos/LinkedIn.svg",
         alt: "Logo LinkedIn",
         link: "https://www.linkedin.com/company/technologiestiftung/",
       },
       {
-        src: "assets/10-Logos/Instagram.svg",
+        src: "assets/11-Logos/Instagram.svg",
         alt: "Logo Instagram",
         link: "https://www.instagram.com/technologiestiftung/",
       },
       {
-        src: "assets/10-Logos/X.svg",
+        src: "assets/11-Logos/X.svg",
         alt: "Logo X (Twitter)",
         link: "https://twitter.com/TSBBerlin",
       },
       {
-        src: "assets/10-Logos/Facebook.svg",
+        src: "assets/11-Logos/Facebook.svg",
         alt: "Logo Facebook",
         link: "https://www.facebook.com/Technologiestiftung",
       },
       {
-        src: "assets/10-Logos/Github.svg",
+        src: "assets/11-Logos/Github.svg",
         alt: "Logo Github",
         link: "https://github.com/technologiestiftung",
       },
       {
-        src: "assets/10-Logos/Youtube.svg",
+        src: "assets/11-Logos/Youtube.svg",
         alt: "Logo Youtube",
         link: "https://www.youtube.com/channel/UCXKw3_0L2rqLpz94L7YwFqg",
       },

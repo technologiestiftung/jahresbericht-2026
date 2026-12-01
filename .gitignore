@@ -277,3 +277,7 @@ CLAUDE.local.md
 .vercel
 next-env.d.ts
 *.pem
+
+# --- Design/content handover (local only, not committed) -------------
+_handover/
+public/fonts
