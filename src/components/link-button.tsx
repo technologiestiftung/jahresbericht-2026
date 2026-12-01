@@ -23,6 +23,7 @@ export function LinkButton({
       // eslint-disable-next-line jsx-a11y/anchor-has-content
       render={<a href={href} target='_blank' rel='noreferrer' />}
       className={className}
+      role="link"
     >
       <PointerIcon
         aria-hidden
