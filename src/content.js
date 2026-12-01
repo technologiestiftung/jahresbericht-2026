@@ -204,9 +204,8 @@ const content = {
         {
           id: "kiVerwaltung1",
           title: "BärGPT",
-          // TODO: "European Public Sector Award 2026/2026" as in the PDF – confirm the award year
           paragraph:
-            "BärGPT hat sich in der Berliner Verwaltung etabliert. Zum ersten Geburtstag im November 2026 zählte der KI-Assistent bereits über 21.000 registrierte Nutzende. Auch technisch ging es voran: Über eine neue Schnittstelle zu Parla greift BärGPT inzwischen auf mehr als 23.000 parlamentarische Dokumente zu. Für seine Entwicklung wurde das CityLAB gemeinsam mit der Senatskanzlei beim European Public Sector Award 2026/2026 mit dem zweiten Platz ausgezeichnet.<br><br>Gefördert von der Senatskanzlei Berlin",
+            "BärGPT hat sich in der Berliner Verwaltung etabliert. Zum ersten Geburtstag im November 2026 zählte der KI-Assistent bereits über 21.000 registrierte Nutzende. Auch technisch ging es voran: Über eine neue Schnittstelle zu Parla greift BärGPT inzwischen auf mehr als 23.000 parlamentarische Dokumente zu. Für seine Entwicklung wurde das CityLAB gemeinsam mit der Senatskanzlei beim European Public Sector Award 2025/2026 mit dem zweiten Platz ausgezeichnet.<br><br>Gefördert von der Senatskanzlei Berlin",
           link: "https://www.technologiestiftung-berlin.de/projekte/baergpt-ki-assistent-fuer-eine-smarte-verwaltung",
           btnText: "Zum Projekt",
           img: {
