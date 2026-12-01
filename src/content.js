@@ -58,6 +58,8 @@ const content = {
           alt: "Ein großer, mit grünem Moos bewachsener Baum füllt einen Ausstellungsraum. An den Ästen hängen leuchtende, blumenartige Objekte, darunter ein Bildschirm mit Daten. Am Boden stehen grüne Sitzhocker und ein Moosteppich.",
         },
         imgPosition: "left",
+        btnText: "Talking Treebot entdecken",
+        link: "https://citylab-berlin.org/projekte/talking-treebot/",
       },
       {
         title: "Februar",
@@ -68,6 +70,8 @@ const content = {
           alt: "Podiumsgespräch: Frau mit roter Brille spricht im Sessel, hinten Logos von Technologiestiftung Berlin und rbb Inforadio.",
         },
         imgPosition: "right",
+        btnText: "Über Einfach Wissen",
+        link: "https://www.technologiestiftung-berlin.de/wissenschaft-im-gespraech-mit-berlin",
       },
       {
         title: "März",
@@ -78,6 +82,8 @@ const content = {
           alt: "Vier Personen stehen lächelnd nebeneinander in einem Raum mit Holzboden, vor einem Banner der &bdquo;Urban Data Platform Hamburg&ldquo; mit der Aufschrift &bdquo;Tschüss Datensilos, mehr Transparenz&ldquo;.",
         },
         imgPosition: "left",
+        btnText: "Mehr zum Data Hub Berlin ",
+        link: "https://data-hub.berlin/",
       },
       {
         title: "April",
@@ -88,6 +94,8 @@ const content = {
           alt: "Zwei Mädchen sitzen nebeneinander an einem Tisch mit mehreren Laptops, LED-Bauteilen und Kabeln, eine von ihnen hält ein Smartphone in der Hand.",
         },
         imgPosition: "right",
+        btnText: "Workshop Datenkompetenz am Schlüsselbund ",
+        link: "https://citylab-berlin.org/blog/datenkompetenz-am-schluesselbund/ ",
       },
       {
         title: "Mai",
@@ -98,6 +106,8 @@ const content = {
           alt: "Eine Person steht mit Mikrofon auf einer Bühne vor einer Leinwand mit der Überschrift &bdquo;Panel: Wer kontrolliert die KI des Staates?&ldquo;, davor sitzt das Publikum.",
         },
         imgPosition: "left",
+        btnText: "Rückblick: Symposium ",
+        link: "https://www.technologiestiftung-berlin.de/profil/blog/rueckblick-symposium-demokratische-ki-berliner-wege-zu-verantwortung-steuerung-und-souveraenitaet",
       },
       {
         title: "Juni",
@@ -108,10 +118,11 @@ const content = {
           alt: "Infostand während der Langen Nacht der Wissenschaften: Holzpavillon, blaue Beachflag mit Logo der Technologiestiftung Berlin, Besucherinnen im Gespräch.",
         },
         imgPosition: "right",
+        btnText: "Mehr zur Langen Nacht der Wissenschaften",
+        link: "https://www.technologiestiftung-berlin.de/lange-nacht-der-wissenschaften ",
       },
       {
         title: "Juli",
-        // TODO: headline has no punctuation in the PDF – colon added, please confirm
         content:
           "Kiezcolors International: Nach Wien entwickelt jetzt auch Basel eine eigene Anwendung aus unserem Open-Source-Tool &ndash; und zeigt, wie Flächen im Kiez genutzt werden.",
         img: {
@@ -119,6 +130,8 @@ const content = {
           alt: "Eine Stadtkarte mit einem markierten Kreis auf einem Stadtplanausschnitt, daneben eine Kiezcolors-Postkarte mit bunten Flächenanteilen (u.&nbsp;a. 26&nbsp;%, 23&nbsp;%, 21&nbsp;%, 11&nbsp;%) und der Unterschrift &bdquo;From Berlin to Basel&ldquo;.",
         },
         imgPosition: "left",
+        btnText: "Kiezcolors erkunden",
+        link: "https://kiezcolors.odis-berlin.de/#13/52.49899/13.3915",
       },
       {
         title: "August",
@@ -129,6 +142,8 @@ const content = {
           alt: "Ein Mädchen ruft spielerisch durch einen Verkehrsleitkegel zu einer lachenden Frau, die auf einer mobilen Holzsitzbank sitzt. Daneben eine Infotafel des Kiezlabors, im Hintergrund ein Kleinkind und ein Backsteingebäude.",
         },
         imgPosition: "right",
+        btnText: "Mehr zum Kiezlabor",
+        link: "https://kiezlabor.de/",
       },
       {
         title: "September",
@@ -139,10 +154,11 @@ const content = {
           alt: "Drei Personen stehen auf einer Bühne vor einer großen Leinwand mit der Aufschrift &bdquo;Gemeinsam Digital Berlin&ldquo;, eine Person spricht ins Mikrofon, im Vordergrund sitzt das Publikum in einem historischen Saal mit Kronleuchtern.",
         },
         imgPosition: "left",
+        btnText: "Rückblick GD:B-Jahreskonferenz ",
+        link: "https://citylab-berlin.org/blog/was-macht-eine-stadt-krisenfest/",
       },
       {
         title: "Oktober",
-        // TODO: headline has no punctuation in the PDF – colon added, please confirm
         content:
           "On/Off: Unter dem Motto &bdquo;On/Off&ldquo; blickt die achte kulturBdigital-Konferenz auf Kontinuitäten und Brüche der Digitalisierung im Kulturbereich.",
         img: {
@@ -150,6 +166,8 @@ const content = {
           alt: "Silvia Faulstich, Bereichsleitung Kultur der Technologiestiftung Berlin, am Pult der &bdquo;On/Off kulturBdigital Konferenz 2026&ldquo;, dahinter Leinwand mit Titel und Visual der Konferenz.",
         },
         imgPosition: "right",
+        btnText: "Rückblick kBd-Konferenz",
+        link: "https://kultur-b-digital.de/blog/on-off-11-impulse-von-der-kulturbdigital-konferenz-2026/",
       },
       {
         title: "November",
@@ -160,6 +178,8 @@ const content = {
           alt: "Eingang der CityLAB-Berlin-Ausstellung: oben Willkommenstext mit Raumplan, unten Bildschirm mit untertiteltem Porträtfilm, zu sehen ist der Leiter des CityLAB Berlin: Dr. Benjamin Seibel.",
         },
         imgPosition: "left",
+        btnText: "Rückblick LABnight",
+        link: "",
       },
       {
         title: "Dezember",
@@ -170,6 +190,8 @@ const content = {
           alt: "Mock-up des Weihnachtsmarkt-Finders. Gelbe Sterne auf einer dunkelblauen Karte zeigen, wo Weihnachtsmärkte zu finden sind.",
         },
         imgPosition: "right",
+        btnText: "Weihnachtsmarkt-Finder erkunden",
+        link: "https://weihnachtsmaerkte.odis-berlin.de/?id=&lang=de",
       },
     ],
   },
