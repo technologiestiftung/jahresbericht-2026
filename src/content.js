@@ -613,11 +613,11 @@ const content = {
       },
       {
         src: "assets/11-Logos/Logo-Sen_KuGZ.webp",
-        alt: "Logo Logo-Sen_KuGZ",
+        alt: "Logo Senatsverwaltung für Kultur und Gesellschaftlichen Zusammenhalt",
       },
       {
         src: "assets/11-Logos/Logo-Sen_WiEnBe.webp",
-        alt: "Logo Logo-Sen_WiEnBe",
+        alt: "Logo Senatsverwaltung für Wirtschaft, Energie und Betriebe",
       },
     ],
   },
