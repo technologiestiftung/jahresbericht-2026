@@ -1,4 +1,6 @@
 // Types for src/content.js. Text fields may contain HTML (e.g. <br>, &ndash;).
+// Exception: `alt` and every field that ends up in an attribute (aria-label, alt) is plain
+// text. Use real characters there („ “ –, \u00A0), never HTML entities.
 
 export type ContentImage = {
   src: string;

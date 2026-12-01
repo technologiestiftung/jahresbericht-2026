@@ -79,7 +79,7 @@ const content = {
           "Ahoi aus Hamburg! Unser Public-Data-Team ist mit der Senatskanzlei bei der Tagung &bdquo;Urbane Datenplattformen &ndash; Dare to share&ldquo; zu Gast.",
         img: {
           src: "assets/02-Rueckblick/TSB-Microsite-2026-Chronologie-03.webp",
-          alt: "Vier Personen stehen lächelnd nebeneinander in einem Raum mit Holzboden, vor einem Banner der &bdquo;Urban Data Platform Hamburg&ldquo; mit der Aufschrift &bdquo;Tschüss Datensilos, mehr Transparenz&ldquo;.",
+          alt: "Vier Personen stehen lächelnd nebeneinander in einem Raum mit Holzboden, vor einem Banner der „Urban Data Platform Hamburg“ mit der Aufschrift „Tschüss Datensilos, mehr Transparenz“.",
         },
         imgPosition: "left",
         btnText: "Mehr zum Data Hub Berlin ",
@@ -103,7 +103,7 @@ const content = {
           "Demokratische KI beim Symposium im Publix: Mit Keynote von Dr. Theresa Züger und starken Panels geht es um Verantwortung, Steuerung und Souveränität bei Künstlicher Intelligenz.",
         img: {
           src: "assets/02-Rueckblick/TSB-Microsite-2026-Chronologie-05.webp",
-          alt: "Eine Person steht mit Mikrofon auf einer Bühne vor einer Leinwand mit der Überschrift &bdquo;Panel: Wer kontrolliert die KI des Staates?&ldquo;, davor sitzt das Publikum.",
+          alt: "Eine Person steht mit Mikrofon auf einer Bühne vor einer Leinwand mit der Überschrift „Panel: Wer kontrolliert die KI des Staates?“, davor sitzt das Publikum.",
         },
         imgPosition: "left",
         btnText: "Rückblick: Symposium ",
@@ -127,7 +127,7 @@ const content = {
           "Kiezcolors International: Nach Wien entwickelt jetzt auch Basel eine eigene Anwendung aus unserem Open-Source-Tool &ndash; und zeigt, wie Flächen im Kiez genutzt werden.",
         img: {
           src: "assets/02-Rueckblick/TSB-Microsite-2026-Chronologie-07.webp",
-          alt: "Eine Stadtkarte mit einem markierten Kreis auf einem Stadtplanausschnitt, daneben eine Kiezcolors-Postkarte mit bunten Flächenanteilen (u.&nbsp;a. 26&nbsp;%, 23&nbsp;%, 21&nbsp;%, 11&nbsp;%) und der Unterschrift &bdquo;From Berlin to Basel&ldquo;.",
+          alt: "Eine Stadtkarte mit einem markierten Kreis auf einem Stadtplanausschnitt, daneben eine Kiezcolors-Postkarte mit bunten Flächenanteilen (u.\u00A0a. 26\u00A0%, 23\u00A0%, 21\u00A0%, 11\u00A0%) und der Unterschrift „From Berlin to Basel“.",
         },
         imgPosition: "left",
         btnText: "Kiezcolors erkunden",
@@ -151,7 +151,7 @@ const content = {
           "Berlin, aber krisenfest: Bei der vierten Jahreskonferenz von Gemeinsam Digital: Berlin geht es um Resilienz als Smart-City-Wert &ndash; von Klimaanpassung bis zur demokratischen Handlungsfähigkeit.",
         img: {
           src: "assets/02-Rueckblick/TSB-Microsite-2026-Chronologie-09.webp",
-          alt: "Drei Personen stehen auf einer Bühne vor einer großen Leinwand mit der Aufschrift &bdquo;Gemeinsam Digital Berlin&ldquo;, eine Person spricht ins Mikrofon, im Vordergrund sitzt das Publikum in einem historischen Saal mit Kronleuchtern.",
+          alt: "Drei Personen stehen auf einer Bühne vor einer großen Leinwand mit der Aufschrift „Gemeinsam Digital Berlin“, eine Person spricht ins Mikrofon, im Vordergrund sitzt das Publikum in einem historischen Saal mit Kronleuchtern.",
         },
         imgPosition: "left",
         btnText: "Rückblick GD:B-Jahreskonferenz ",
@@ -163,7 +163,7 @@ const content = {
           "On/Off: Unter dem Motto &bdquo;On/Off&ldquo; blickt die achte kulturBdigital-Konferenz auf Kontinuitäten und Brüche der Digitalisierung im Kulturbereich.",
         img: {
           src: "assets/02-Rueckblick/TSB-Microsite-2026-Chronologie-10.webp",
-          alt: "Silvia Faulstich, Bereichsleitung Kultur der Technologiestiftung Berlin, am Pult der &bdquo;On/Off kulturBdigital Konferenz 2026&ldquo;, dahinter Leinwand mit Titel und Visual der Konferenz.",
+          alt: "Silvia Faulstich, Bereichsleitung Kultur der Technologiestiftung Berlin, am Pult der „On/Off kulturBdigital Konferenz 2026“, dahinter Leinwand mit Titel und Visual der Konferenz.",
         },
         imgPosition: "right",
         btnText: "Rückblick kBd-Konferenz",
@@ -211,7 +211,7 @@ const content = {
           btnText: "Zur Webseite",
           img: {
             src: "assets/03-SmartCity/TSB-Microsite-2026-SmartCity-01.webp",
-            alt: "Ausstellungsraum mit schräg angeordneten Leuchtröhren an schwarzen Wänden. Eine Frau mit VR-Brille sitzt vor Bildschirmen zu &bdquo;Carbon Cycle City&ldquo;, daneben eine Tafel zur &bdquo;Quantified Trees &ndash; Baumblick App&ldquo;.",
+            alt: "Ausstellungsraum mit schräg angeordneten Leuchtröhren an schwarzen Wänden. Eine Frau mit VR-Brille sitzt vor Bildschirmen zu „Carbon Cycle City“, daneben eine Tafel zur „Quantified Trees – Baumblick App“.",
             copyright: "Foto: Sabine Zoltnere",
           },
         },
@@ -292,7 +292,7 @@ const content = {
           btnText: "Zur Webseite",
           img: {
             src: "assets/05-PublicData/TSB-Microsite-2026-PublicData-02.webp",
-            alt: "Laptop und Smartphone mit der Website &bdquo;Data Hub Berlin&ldquo;, auf der bunte Würfel-Illustrationen zu sehen sind.",
+            alt: "Laptop und Smartphone mit der Website „Data Hub Berlin“, auf der bunte Würfel-Illustrationen zu sehen sind.",
           },
         },
         {
@@ -304,7 +304,7 @@ const content = {
           btnText: "Zur Karte",
           img: {
             src: "assets/05-PublicData/TSB-Microsite-2026-PublicData-03.webp",
-            alt: "Laptop und Smartphone mit der Anwendung &bdquo;Deine emotionale Stadt&ldquo;: Eine Berlin-Karte zeigt in gelben Sechsecken, wo Menschen Freude empfinden.",
+            alt: "Laptop und Smartphone mit der Anwendung „Deine emotionale Stadt“: Eine Berlin-Karte zeigt in gelben Sechsecken, wo Menschen Freude empfinden.",
           },
         },
       ],
@@ -338,7 +338,7 @@ const content = {
           btnText: "Zum Projekt",
           img: {
             src: "assets/06-Resilienz/TSB-Microsite-2026-Resilienz-02.webp",
-            alt: "Laptop und zwei Smartphones mit Anwendungen: SmartWater BGI-Planer mit Karte, Hochwasser-Infoportal und das Spiel &bdquo;Schwammtastisch&ldquo;.",
+            alt: "Laptop und zwei Smartphones mit Anwendungen: SmartWater BGI-Planer mit Karte, Hochwasser-Infoportal und das Spiel „Schwammtastisch“.",
           },
         },
       ],
@@ -437,7 +437,7 @@ const content = {
           btnText: "Unsere Veranstaltungen",
           img: {
             src: "assets/09-Bildung/TSB-Microsite-2026-Bildung-01.webp",
-            alt: "Vier Menschen auf der Bühne bei der Podiumsdiskussion beim &bdquo;Symposium Demokratische KI&ldquo;, im Hintergrund ein Screen mit dem Thema &bdquo;Demokratische KI als Standortfaktor&ldquo;, im Vordergrund das Publikum.",
+            alt: "Vier Menschen auf der Bühne bei der Podiumsdiskussion beim „Symposium Demokratische KI“, im Hintergrund ein Screen mit dem Thema „Demokratische KI als Standortfaktor“, im Vordergrund das Publikum.",
             copyright: "Foto: Marie Liebscher",
           },
         },
@@ -463,7 +463,7 @@ const content = {
           btnText: "Zum Projekt",
           img: {
             src: "assets/09-Bildung/TSB-Microsite-2026-Bildung-03.webp",
-            alt: "Person hält ein Smartphone mit der AzuKi-App: &bdquo;Finde eine Ausbildung, die zu dir passt&ldquo;.",
+            alt: "Person hält ein Smartphone mit der AzuKi-App: „Finde eine Ausbildung, die zu dir passt“.",
           },
         },
         {
