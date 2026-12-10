@@ -52,6 +52,13 @@ export function ProjectSticky({ chapter }: ProjectStickyProps) {
           aria-label={img.alt}
           className='absolute inset-0 xl:hidden'
         />
+        {/* Below xl the image is a full-screen background, so the credit sits inside it,
+            8px above the fixed nav bar (nav top: 16px + 48px mobile, 32px + 56px md) */}
+        {img.copyright && (
+          <p className='absolute bottom-18 left-2 rounded-card bg-black/60 px-1.5 py-0.5 font-serif text-caption leading-4 text-white md:bottom-24 xl:hidden'>
+            {img.copyright}
+          </p>
+        )}
         <img
           src={img.src}
           alt={img.alt}

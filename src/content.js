@@ -380,7 +380,7 @@ const content = {
       id: "kultur",
       title: "Kultur",
       navTitle: "Kultur",
-      text: "Wie hält eine Kulturszene ihre digitale Infrastruktur aufrecht, wenn Fördermittel schrumpfen? Im Beteiligungsprozess der Berliner Kulturkonferenz für ein Kulturfördergesetz koordinieren wir die Fachgruppe Digitalität. Daneben unterstützen wir Kultureinrichtungen dabei, mit weniger Ressourcen digital handlungsfähig zu bleiben, von einer gemeinsamen IT-Anlaufstelle bis zu einem Tool, das weiße Flecken auf der kulturellen Landkarte sichtbarer macht.",
+      text: "Wie hält eine Kulturszene ihre digitale Infrastruktur aufrecht, wenn Fördermittel schrumpfen? Im Beteiligungsprozess der Berliner Kulturkonferenz für ein Kulturfördergesetz koordinieren wir die Fachgruppe Digitalität. Daneben unterstützen wir Kultureinrichtungen dabei, mit weniger Ressourcen digital handlungsfähig zu bleiben: von einer gemeinsamen IT-Anlaufstelle bis zu einem Tool, das weiße Flecken auf der kulturellen Landkarte sichtbarer macht.",
       projects: [
         {
           id: "kultur1",
@@ -399,7 +399,7 @@ const content = {
           id: "kultur2",
           title: "Shared IT-Services",
           paragraph:
-            "Viele Kultureinrichtungen betreiben ihre digitale Ausstattung ohne eigenes Fachpersonal und neben dem eigentlichen Kulturbetrieb. Im Auftrag der Senatsverwaltung für Kultur und Gesellschaftlichen Zusammenhalt erprobte die Technologiestiftung im Pilotprojekt Shared IT-Services eine gemeinsame Servicestelle, mit über 90 befragten und 10 testenden Einrichtungen. Das Ziel: ein Modell, von dem möglichst viele profitieren.",
+            "Viele Kulturakteur:innen betreiben ihre digitale Ausstattung ohne eigenes Fachpersonal und neben dem eigentlichen Kulturbetrieb. Im Auftrag der Senatsverwaltung für Kultur und Gesellschaftlichen Zusammenhalt erprobte die Technologiestiftung im Pilotprojekt Shared IT-Services eine gemeinsame Servicestelle, mit über 90 befragten und zehn testenden Einrichtungen. Das Ziel: ein Modell, von dem möglichst viele profitieren.",
           link: "https://www.technologiestiftung-berlin.de/projekte/shared-it-services-erprobung-einer-zentralen-servicestelle-fuer-die-kultur",
           btnText: "Zum Projekt",
           img: {
@@ -445,7 +445,7 @@ const content = {
           id: "bildung2",
           title: "Lange Nacht der Wissenschaften",
           paragraph:
-            "Wer wissen will, ob der Keller beim nächsten Starkregen vollläuft, bekam bei der Langen Nacht der Wissenschaften eine Antwort für die eigene Postleitzahl. Am 6. Juni zeigte die Technologiestiftung wissbegierigen Besucher:innen in Adlershof das Hochwasser-Infoportal, seit Mai offizieller Bürger:innen-Service des Landes Berlin. Gleich daneben beantwortete die Berliner Erfrischungskarte eine andere drängende Frage, nämlich wo es in der Stadt noch Schatten gibt. Bei den gegenwärtigen Hitzerekorden war genau das an diesem Abend besonders gefragt.",
+            "Wer wissen will, ob der Keller beim nächsten Starkregen vollläuft, bekam bei der Langen Nacht der Wissenschaften eine Antwort für die eigene Postleitzahl. Am 6. Juni zeigte die Technologiestiftung wissbegierigen Besucher:innen am Wissenschaftsstandort Adlershof das Hochwasser-Infoportal, seit Mai offizieller Bürger:innen-Service des Landes Berlin. Gleich daneben beantwortete die Berliner Erfrischungskarte eine andere drängende Frage, nämlich wo es in der Stadt noch Schatten gibt. Bei den gegenwärtigen Hitzerekorden war genau das an diesem Abend besonders gefragt.",
           img: {
             src: "assets/09-Bildung/TSB-Microsite-2026-Bildung-02.webp",
             alt: "Stand der Technologiestiftung Berlin während der Langen Nacht der Wissenschaften. Auf dem Tisch steht die Kiezbox und ein Screen, dahinter stehen drei Mitarbeitende und grüßen in die Kamera.",
@@ -455,10 +455,8 @@ const content = {
         {
           id: "bildung3",
           title: "AzuKi",
-          subtitle:
-            "KI hilft bei der Suche nach dem passenden Ausbildungsberuf",
           paragraph:
-            "Was kann ich gut? Und welcher Beruf passt eigentlich zu mir? Bei diesen Fragen unterstützt AzuKi junge Menschen. Den KI-Assistenten hat das CityLAB gemeinsam mit JOBLINGE e.&nbsp;V. und Jugendlichen entwickelt. Statt eines leeren Chatfensters führt AzuKi mit gezielten Fragen durch die Berufsorientierung und schlägt passende Ausbildungsberufe vor. Dabei berücksichtigt die Anwendung persönliche Stärken und Interessen.<br><br>In Kooperation mit JOBLINGE e.&nbsp;V. und gefördert vom Bundesministerium für Arbeit und Soziales",
+            "Was kann ich gut? Und welcher Beruf passt eigentlich zu mir? Bei diesen Fragen unterstützt AzuKi junge Menschen. Den KI-Assistenten hat das CityLAB gemeinsam mit JOBLINGE Berlin und Jugendlichen entwickelt. Statt eines leeren Chatfensters führt AzuKi mit gezielten Fragen durch die Berufsorientierung und schlägt passende Ausbildungsberufe vor. Dabei berücksichtigt die Anwendung persönliche Stärken und Interessen.<br><br>In Kooperation mit JOBLINGE e.V. und gefördert vom Bundesministerium für Arbeit und Soziales",
           link: "https://www.technologiestiftung-berlin.de/projekte/azuki-dein-ausbildungsassistent",
           btnText: "Zum Projekt",
           img: {
@@ -471,7 +469,7 @@ const content = {
           id: "bildung4",
           title: "Hacking Innovation Bias",
           paragraph:
-            "Technik ist nicht neutral, das zeigen Studierende im TU-Seminar &bdquo;Hacking Innovation Bias&ldquo; ganz handfest. Mit Bauteilen aus der Hacking Box bauen sie kritische Artefakte, die Geschlechterstereotype in Forschung und Technik hinterfragen und zum Diskurs einladen. 2026 kamen wieder neue Prototypen dazu. Einige liefen bereits bei der Langen Nacht der Wissenschaften vor Publikum. Eine Auswahl aus mehreren Semestern wurde dieses Jahr auch beim Open Hardware Summit in Berlin gezeigt.",
+            "Technik ist nicht neutral, das zeigen Studierende im Seminar &bdquo;Hacking Innovation Bias&ldquo; der Technischen Universität Berlin ganz handfest. Mit Bauteilen aus der Hacking Box bauen sie kritische Artefakte, die Geschlechterstereotype in Forschung und Technik hinterfragen und zum Diskurs einladen. 2026 kamen wieder neue Prototypen dazu. Einige liefen bereits bei der Langen Nacht der Wissenschaften vor Publikum. Eine Auswahl aus mehreren Semestern wurde dieses Jahr auch beim Open Hardware Summit in Berlin gezeigt.",
           img: {
             src: "assets/09-Bildung/TSB-Microsite-2026-Bildung-04.webp",
             alt: "Frau setzt ein lasergeschnittenes Holzgehäuse zusammen, daneben liegen ein Mikrocontroller und Kabel.",
@@ -481,8 +479,9 @@ const content = {
         {
           id: "bildung5",
           title: "Stiftung Analytische Röntgenphysik",
+          subtitle: "17 Jahre Licht auf kurze Wellen",
           paragraph:
-            "17 Jahre Licht auf kurze Wellen: Seit 2009 unterstützt eine eigene Stiftung, getragen von 13 Unternehmen aus der Röntgenanalytik-Branche, die Röntgenphysik an der Technischen Universität Berlin (TU Berlin). Die Technologiestiftung verwaltet sie als Treuhänderin. 2026 endet die laufende Förderperiode, die seit 2021 jährlich 45.000 Euro sowie zusätzlich 96.300 Euro an Sonderzuwendungen bereitstellte. Über die gesamte Laufzeit seit 2009 sind so rund 1,25 Millionen Euro in die Forschung zu kurzwelliger Strahlung am Institut für Physik und Astronomie geflossen.<br><br>Um diese Forschung auch in Zukunft an der TU sichern zu können, führen wir Gespräche mit dem Universitätspräsidium und potenziellen Stifter:innen.",
+            "Seit 2009 unterstützt eine eigene Stiftung, getragen von 13 Unternehmen aus der Röntgenanalytik-Branche, die Röntgenphysik an der Technischen Universität Berlin (TU Berlin). Die Technologiestiftung verwaltet sie als Treuhänderin. 2026 endet die laufende Förderperiode. Seit 2021 flossen jährlich 45.000 Euro reguläre Förderung sowie insgesamt 213.000 Euro an Sonderzuwendungen, zusammen 438.000 Euro. Über die gesamte Laufzeit seit 2009 sind so rund 1,36 Millionen Euro in die Forschung zu kurzwelliger Strahlung am Institut für Physik und Astronomie geflossen.<br><br>Um diese Forschung auch in Zukunft sichern zu können, haben wir mit den Stifter:innen Gespräche geführt und eine weitere Ausstattung der Förderung erreicht. Zur Weiterführung der Förderung verhandeln wir 2027 mit der TU Berlin.",
           img: {
             src: "assets/09-Bildung/TSB-Microsite-2026-Bildung-05.webp",
             alt: "Blick auf das Hauptgebäude der Technischen Universität Berlin.",
@@ -568,7 +567,7 @@ const content = {
         name: "Anja Lüttmann",
         position: "Bereichsleitung Smart City & Verwaltungsinnovation",
         intro:
-          "KI-Tools haben meinen Arbeitsalltag stark geprägt und ich handle immer noch aus, wie sich meine Rolle dadurch verändert. Spannender finde ich inzwischen aber die Frage, wie KI die Zusammenarbeit im Team und Führung verändert.",
+          "KI-Tools haben meinen Arbeitsalltag stark geprägt und ich handle immer noch aus, wie sich meine Rolle dadurch verändert. Spannender finde ich inzwischen aber die Frage, wie KI Teamarbeit und Führung verändert.",
         img: {
           src: "assets/10-Stimmen/TSB-Microsite-2026-Stimmen-Anja.webp",
           alt: "Porträt von Anja",
