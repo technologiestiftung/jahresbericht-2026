@@ -83,10 +83,9 @@ export function NavBar() {
       // Hidden nav: not focusable and not read by screen readers
       inert={!isVisible}
       className={cn(
-        "fixed bottom-8 left-1/2 z-30 grid -translate-x-1/2 grid-cols-[1fr_48px] gap-2 transition-all duration-500 ease-in-out md:z-10 md:grid-cols-[1fr_56px]",
-        // Hidden below the viewport edge: own height + bottom gap (32px) + shadow (~9px).
-        // Arbitrary value because no spacing token covers this calc.
-        !isVisible && "translate-y-[calc(100%+41px)]",
+        "fixed bottom-4 left-1/2 z-30 grid -translate-x-1/2 grid-cols-[1fr_48px] gap-2 transition-all duration-500 ease-in-out md:bottom-8 md:z-10 md:grid-cols-[1fr_56px]",
+        !isVisible &&
+          "translate-y-[calc(100%+25px)] md:translate-y-[calc(100%+41px)]",
       )}
     >
       <div
