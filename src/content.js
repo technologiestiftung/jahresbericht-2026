@@ -233,7 +233,7 @@ const content = {
           img: {
             src: "assets/04-KI-Verwaltung/TSB-Microsite-2026-KI-01.webp",
             alt: "Laptop auf einem Tisch, daneben Hände von zwei Personen. Auf dem Bildschirm ist der Chat BärGPT geöffnet.",
-            // TODO credit: "wird u. U. in Korrekturschleife ergänzt"
+            copyright: "Florian Reimann",
           },
         },
         {
@@ -259,7 +259,7 @@ const content = {
           img: {
             src: "assets/04-KI-Verwaltung/TSB-Microsite-2026-KI-03.webp",
             alt: "Workshop in einem abgedunkelten Raum: Teilnehmende an Tischreihen hören einem Vortragenden zu, auf Leinwänden ist eine Präsentation zu sehen.",
-            // TODO credit: "wird in Korrekturschleife ergänzt"
+            copyright: "Lars Hübner",
           },
         },
       ],
@@ -324,8 +324,8 @@ const content = {
           btnText: "Zum Projekt",
           img: {
             src: "assets/06-Resilienz/TSB-Microsite-2026-Resilienz-01.webp",
-            alt: "Julia Zimmermann steht mit drei Mitgliedern der Berliner Feuerwehr auf der Dachterrasse der Technologiestiftung Berlin, im Vordergrund die Kiezbox.",
-            // TODO credit: "wird in Korrekturschleife ergänzt"
+            alt: "Julia Zimmermann, Bereichsleitung Digital Services,  steht mit drei Mitgliedern der Berliner Feuerwehr auf der Dachterrasse der Technologiestiftung Berlin, im Vordergrund die Kiezbox.",
+            copyright: "Marie Liebscher",
           },
         },
         {
@@ -448,8 +448,8 @@ const content = {
             "Wer wissen will, ob der Keller beim nächsten Starkregen vollläuft, bekam bei der Langen Nacht der Wissenschaften eine Antwort für die eigene Postleitzahl. Am 6. Juni zeigte die Technologiestiftung wissbegierigen Besucher:innen in Adlershof das Hochwasser-Infoportal, seit Mai offizieller Bürger:innen-Service des Landes Berlin. Gleich daneben beantwortete die Berliner Erfrischungskarte eine andere drängende Frage, nämlich wo es in der Stadt noch Schatten gibt. Bei den gegenwärtigen Hitzerekorden war genau das an diesem Abend besonders gefragt.",
           img: {
             src: "assets/09-Bildung/TSB-Microsite-2026-Bildung-02.webp",
-            // TODO: alt text in the PDF is the 2025 one – the 2026 photo shows a wooden pavilion, please check
             alt: "Stand der Technologiestiftung Berlin während der Langen Nacht der Wissenschaften. Auf dem Tisch steht die Kiezbox und ein Screen, dahinter stehen drei Mitarbeitende und grüßen in die Kamera.",
+            copyright: "Marie Liebscher",
           },
         },
         {
@@ -464,6 +464,7 @@ const content = {
           img: {
             src: "assets/09-Bildung/TSB-Microsite-2026-Bildung-03.webp",
             alt: "Person hält ein Smartphone mit der AzuKi-App: „Finde eine Ausbildung, die zu dir passt“.",
+            copyright: "Marie Liebscher",
           },
         },
         {
@@ -633,11 +634,6 @@ const content = {
         src: "assets/11-Logos/Instagram.svg",
         alt: "Logo Instagram",
         link: "https://www.instagram.com/technologiestiftung/",
-      },
-      {
-        src: "assets/11-Logos/X.svg",
-        alt: "Logo X (Twitter)",
-        link: "https://twitter.com/TSBBerlin",
       },
       {
         src: "assets/11-Logos/Facebook.svg",
