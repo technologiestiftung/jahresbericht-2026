@@ -178,8 +178,8 @@ const content = {
           alt: "Eingang der CityLAB-Berlin-Ausstellung: oben Willkommenstext mit Raumplan, unten Bildschirm mit untertiteltem Porträtfilm, zu sehen ist der Leiter des CityLAB Berlin: Dr. Benjamin Seibel.",
         },
         imgPosition: "left",
-        btnText: "Rückblick LABnight",
-        link: "",
+        btnText: "Fotoalbum ansehen",
+        link: "https://www.flickr.com/photos/182217318@N05/",
       },
       {
         title: "Dezember",
