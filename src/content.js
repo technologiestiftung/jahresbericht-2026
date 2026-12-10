@@ -233,7 +233,7 @@ const content = {
           img: {
             src: "assets/04-KI-Verwaltung/TSB-Microsite-2026-KI-01.webp",
             alt: "Laptop auf einem Tisch, daneben Hände von zwei Personen. Auf dem Bildschirm ist der Chat BärGPT geöffnet.",
-            copyright: "Florian Reimann",
+            copyright: "Foto: Florian Reimann",
           },
         },
         {
@@ -259,7 +259,7 @@ const content = {
           img: {
             src: "assets/04-KI-Verwaltung/TSB-Microsite-2026-KI-03.webp",
             alt: "Workshop in einem abgedunkelten Raum: Teilnehmende an Tischreihen hören einem Vortragenden zu, auf Leinwänden ist eine Präsentation zu sehen.",
-            copyright: "Lars Hübner",
+            copyright: "Foto: Lars Hübner",
           },
         },
       ],
@@ -325,7 +325,7 @@ const content = {
           img: {
             src: "assets/06-Resilienz/TSB-Microsite-2026-Resilienz-01.webp",
             alt: "Julia Zimmermann, Bereichsleitung Digital Services,  steht mit drei Mitgliedern der Berliner Feuerwehr auf der Dachterrasse der Technologiestiftung Berlin, im Vordergrund die Kiezbox.",
-            copyright: "Marie Liebscher",
+            copyright: "Foto: Marie Liebscher",
           },
         },
         {
@@ -449,7 +449,7 @@ const content = {
           img: {
             src: "assets/09-Bildung/TSB-Microsite-2026-Bildung-02.webp",
             alt: "Stand der Technologiestiftung Berlin während der Langen Nacht der Wissenschaften. Auf dem Tisch steht die Kiezbox und ein Screen, dahinter stehen drei Mitarbeitende und grüßen in die Kamera.",
-            copyright: "Marie Liebscher",
+            copyright: "Foto: Marie Liebscher",
           },
         },
         {
@@ -462,7 +462,7 @@ const content = {
           img: {
             src: "assets/09-Bildung/TSB-Microsite-2026-Bildung-03.webp",
             alt: "Person hält ein Smartphone mit der AzuKi-App: „Finde eine Ausbildung, die zu dir passt“.",
-            copyright: "Marie Liebscher",
+            copyright: "Foto: Marie Liebscher",
           },
         },
         {
