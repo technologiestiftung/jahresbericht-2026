@@ -200,7 +200,7 @@ const content = {
       id: "smartCity",
       title: "Smart City",
       navTitle: "Smart City",
-      text: "Eine digitale Stadt entsteht dort, wo neue Verfahren auf Alltag treffen: in Ämtern, Bezirken und im Kiez. Wir entwickeln Technologien und Formate, die Verwaltung modernisieren und Daten nutzbar machen &ndash; Beteiligung inklusive. Getestet wird mit den Menschen, die sie nutzen, und wir schauen genau hin, was im Alltag wirklich hilft. Dazu zählen Maßnahmen der Berliner Smart City-Strategie ebenso wie KI-Anwendungen für Verwaltungswissen.",
+      text: "Eine digitale Stadt entsteht dort, wo neue Verfahren auf Alltag treffen: in Ämtern, Bezirken und im Kiez. Wir entwickeln Technologien und Formate, die Verwaltung modernisieren und Daten nutzbar machen &ndash; Beteiligung inklusive. Getestet wird mit den Menschen, die sie nutzen, und wir schauen genau hin, was im Alltag wirklich hilft. Dazu zählen Maßnahmen der Berliner Smart-City-Strategie ebenso wie KI-Anwendungen für Verwaltungswissen.",
       projects: [
         {
           id: "smartCity1",
@@ -240,7 +240,7 @@ const content = {
           id: "kiVerwaltung2",
           title: "Parla Bund &ndash; Deutschland, was geht?",
           paragraph:
-            "Parla erleichtert mit KI die Recherche in über 22.000 Dokumenten des Berliner Abgeordnetenhauses. 2026 nahm das Team mit &bdquo;Parla Bund&ldquo; den Bundestag ins Visier: Bei der Mission &bdquo;Deutschland, was geht?&ldquo; von SPRIN-D und Bundesministerium für Digitales und Staatsmodernisierung wurde es als eines von 20 Projekten unter 300 Einreichungen ausgewählt. Das Team bindet den Dokumentenbestand des Bundestages an und testet den Prototyp mit Nutzenden. Am Ende wählt eine Jury fünf Projekte für eine Weiterförderung 2027 aus, dann könnte Parla Bund den nächsten Schritt gehen, um den Zugang zu den Informationen des Bundestags zu erleichtern.<br><br>Gefördert von der Senatskanzlei Berlin",
+            "Parla erleichtert mit KI die Recherche in über 22.000 Dokumenten des Berliner Abgeordnetenhauses. 2026 nahm das Team mit Parla Bund den Bundestag ins Visier: Bei der Mission &bdquo;Deutschland, was geht?&ldquo; von SPRIN-D und Bundesministerium für Digitales und Staatsmodernisierung wurde es als eines von 20 Projekten unter 300 Einreichungen ausgewählt. Das Team bindet den Dokumentenbestand des Bundestages an und testet den Prototyp mit Nutzenden. Am Ende wählt eine Jury fünf Projekte für eine Weiterförderung 2027 aus, dann könnte Parla Bund den nächsten Schritt gehen, um den Zugang zu den Informationen des Bundestags zu erleichtern.<br><br>Gefördert von der Senatskanzlei Berlin",
           link: "https://www.parla.berlin/",
           btnText: "Zur Webseite",
           img: {
@@ -287,7 +287,7 @@ const content = {
           id: "publicData2",
           title: "Data Hub Berlin",
           paragraph:
-            "Daten gibt es in Berlins Verwaltung reichlich. Doch sie über Behörden und Fachbereiche hinweg nutzbar zu machen, ist oft aufwendig. Der Data Hub Berlin Prototyp soll das ändern. Nach einem Jahr Testbetrieb hat der Senat beschlossen, die Plattform als dauerhafte Infrastruktur zu etablieren. 2026 erprobten wir gemeinsam mit der Berliner Verwaltung knapp 10 Anwendungsfälle. Sie zeigen, wie sich Daten besser verknüpfen und für die tägliche Arbeit nutzen lassen.<br><br>Eine Maßnahme der Smart City Strategie Gemeinsam Digital: Berlin und gefördert von der Senatskanzlei Berlin",
+            "Daten gibt es in Berlins Verwaltung reichlich. Doch sie über Behörden und Fachbereiche hinweg nutzbar zu machen, ist oft aufwendig. Der Data Hub Berlin Prototyp soll das ändern. Nach einem Jahr Testbetrieb hat der Senat beschlossen, die Plattform als dauerhafte Infrastruktur zu etablieren. 2026 erprobten wir gemeinsam mit der Berliner Verwaltung knapp zehn Anwendungsfälle. Sie zeigen, wie sich Daten besser verknüpfen und für die tägliche Arbeit nutzen lassen.<br><br>Eine Maßnahme der Smart-City-Strategie Gemeinsam Digital: Berlin und gefördert von der Senatskanzlei Berlin",
           link: "https://data-hub.berlin",
           btnText: "Zur Webseite",
           img: {
@@ -319,7 +319,7 @@ const content = {
           id: "resilienz1",
           title: "Kiezbox 2.0",
           paragraph:
-            "Anfang 2026 legte ein Anschlag auf eine Kabelbrücke in Steglitz-Zehlendorf den Südwesten Berlins lahm, über 45.000 Haushalte blieben bei Minusgraden fast viereinhalb Tage ohne Strom. Für solche Lagen ist die Kiezbox gedacht: Im Alltag unterstützt sie Bürger:innen bei Präventionsmaßnahmen und Selbsthilfe, im Krisenfall wird daraus ein stromautarkes Notfall-WLAN. Der Ausfall gab dem Konzept ungeplante Aktualität. Die Expert:innenkommission des Regierenden Bürgermeisters, Kai Wegner, empfiehlt in ihrem Positionspapier &bdquo;Resilienz in Berlin&ldquo; seither, die Kiezbox zu einem flächendeckenden Kommunikationsnetz auszubauen.<br><br>Eine Pilotmaßnahme der Smart City Strategie Gemeinsam Digital: Berlin und gefördert von der Senatskanzlei Berlin",
+            "Anfang 2026 legte ein Anschlag auf eine Kabelbrücke in Steglitz-Zehlendorf den Südwesten Berlins lahm, über 45.000 Haushalte blieben bei Minusgraden fast viereinhalb Tage ohne Strom. Für solche Lagen ist die Kiezbox gedacht: Im Alltag unterstützt sie Bürger:innen bei Präventionsmaßnahmen und Selbsthilfe, im Krisenfall wird daraus ein stromautarkes Notfall-WLAN. Der Ausfall gab dem Konzept ungeplante Aktualität. Die Expert:innenkommission des Regierenden Bürgermeisters, Kai Wegner, empfiehlt in ihrem Positionspapier &bdquo;Resilienz in Berlin&ldquo; seither, die Kiezbox zu einem flächendeckenden Kommunikationsnetz auszubauen.<br><br>Eine Pilotmaßnahme der Smart-City-Strategie Gemeinsam Digital: Berlin und gefördert von der Senatskanzlei Berlin",
           link: "https://www.technologiestiftung-berlin.de/projekte/kiezbox-2",
           btnText: "Zum Projekt",
           img: {
@@ -333,7 +333,7 @@ const content = {
           title: "SmartWater",
           subtitle: "Drei Werkzeuge für die Schwammstadt Berlin",
           paragraph:
-            "Wenn Starkregen Straßen überflutet und Hitzewellen die Stadt aufheizen, braucht Berlin neue Wege im Umgang mit Wasser. Im Projekt SmartWater haben wir dafür drei Werkzeuge für die Pilotgebiete Pankow und Friedrichshain-Kreuzberg entwickelt. Sie helfen bei der Planung blau-grüner Infrastruktur, machen Regenwassermanagement spielerisch erlebbar und informieren über individuelle Hochwasserrisiken. Seit 2026 sind alle drei Anwendungen im Einsatz.<br><br>Eine Pilotmaßnahme der Smart City Strategie Gemeinsam Digital: Berlin und gefördert von der Senatskanzlei Berlin",
+            "Wenn Starkregen Straßen überflutet und Hitzewellen die Stadt aufheizen, braucht Berlin neue Wege im Umgang mit Wasser. Im Projekt SmartWater haben wir dafür drei Werkzeuge für die Pilotgebiete Pankow und Friedrichshain-Kreuzberg entwickelt. Sie helfen bei der Planung blau-grüner Infrastruktur, machen Regenwassermanagement spielerisch erlebbar und informieren über individuelle Hochwasserrisiken. Seit 2026 sind alle drei Anwendungen im Einsatz.<br><br>Eine Pilotmaßnahme der Smart-City-Strategie Gemeinsam Digital: Berlin und gefördert von der Senatskanzlei Berlin",
           link: "https://www.technologiestiftung-berlin.de/projekte/smartwater",
           btnText: "Zum Projekt",
           img: {
