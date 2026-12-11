@@ -53,7 +53,7 @@ export function ProjectSticky({ chapter }: ProjectStickyProps) {
           className='absolute inset-0 xl:hidden'
         />
         {img.copyright && (
-          <p className='absolute right-4 bottom-24 rotate-180 rounded-card bg-black/60 px-1 py-1 font-serif text-caption leading-4 text-white [writing-mode:vertical-rl] md:bottom-24 xl:hidden'>
+          <p className='absolute right-4 bottom-18 rotate-180 rounded-card bg-black/60 p-1 font-serif text-caption leading-4 text-white [writing-mode:vertical-rl] md:right-auto md:bottom-2 md:left-2 md:rotate-0 md:py-0.5 md:[writing-mode:horizontal-tb] xl:hidden'>
             {img.copyright}
           </p>
         )}
