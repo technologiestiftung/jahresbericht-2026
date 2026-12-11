@@ -1,4 +1,71 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>technologiestiftung/renovate-config"]
+  "extends": ["config:best-practices", ":semanticCommits"],
+  "baseBranchPatterns": ["staging"],
+  "timezone": "Europe/Berlin",
+  "schedule": ["before 7am on the first day of the month"],
+  "minimumReleaseAge": "14 days",
+  "prConcurrentLimit": 3,
+  "packageRules": [
+    {
+      "description": "All patch/minor updates in one PR, merged into staging by Renovate once the CI workflow is green",
+      "matchUpdateTypes": ["patch", "minor"],
+      "groupName": "non-major",
+      "automerge": true,
+      "platformAutomerge": false
+    },
+    {
+      "description": "Majors only after approval in the Dependency Dashboard, never automerged",
+      "matchUpdateTypes": ["major"],
+      "dependencyDashboardApproval": true,
+      "automerge": false
+    },
+    {
+      "matchUpdateTypes": ["major"],
+      "matchPackageNames": [
+        "react",
+        "react-dom",
+        "@types/react",
+        "@types/react-dom"
+      ],
+      "groupName": "react"
+    },
+    {
+      "matchUpdateTypes": ["major"],
+      "matchPackageNames": ["vite", "@vitejs/**", "vite-plugin-*"],
+      "groupName": "vite"
+    },
+    {
+      "matchUpdateTypes": ["major"],
+      "matchPackageNames": [
+        "eslint",
+        "@eslint/**",
+        "eslint-plugin-*",
+        "eslint-config-prettier",
+        "typescript-eslint",
+        "globals"
+      ],
+      "groupName": "eslint"
+    },
+    {
+      "matchUpdateTypes": ["major"],
+      "matchPackageNames": ["prettier", "prettier-plugin-*"],
+      "groupName": "prettier"
+    },
+    {
+      "matchUpdateTypes": ["major"],
+      "matchPackageNames": ["tailwindcss", "@tailwindcss/**", "tw-animate-css"],
+      "groupName": "tailwind"
+    },
+    {
+      "matchUpdateTypes": ["major"],
+      "matchPackageNames": ["typescript"],
+      "groupName": "typescript"
+    },
+    {
+      "matchUpdateTypes": ["major"],
+      "matchManagers": ["github-actions"],
+      "groupName": "github actions"
+    }
+  ]
 }

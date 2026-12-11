@@ -3,6 +3,7 @@ import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { LinkButton } from "@/components/link-button";
 import { RichText } from "@/components/rich-text";
 import content, { type Chapter } from "@/content";
+import { cn } from "@/lib/utils";
 
 type ProjectStickyProps = {
   chapter: Chapter;
@@ -37,16 +38,25 @@ export function ProjectSticky({ chapter }: ProjectStickyProps) {
   }, [projects]);
 
   const { img } = projects[activeIndex];
+  const bgUrl = new URL(img.mobileSrc ?? img.src, document.baseURI).href;
 
   return (
     <section id={`${id}-sticky`} className='relative'>
       <div
         key={activeIndex}
-        style={
-          { "--bg": `url('${img.mobileSrc ?? img.src}')` } as CSSProperties
-        }
+        style={{ "--bg": `url('${bgUrl}')` } as CSSProperties}
         className='sticky top-0 right-0 -z-1 flex h-full min-h-screen w-full flex-col items-center justify-center bg-(image:--bg) bg-cover bg-center bg-no-repeat max-xl:animate-fade-in xl:h-auto xl:bg-none'
       >
+        <div
+          role='img'
+          aria-label={img.alt}
+          className='absolute inset-0 xl:hidden'
+        />
+        {img.copyright && (
+          <p className='absolute right-4 bottom-18 rotate-180 rounded-card bg-black/60 p-1 font-serif text-caption leading-4 text-white [writing-mode:vertical-rl] md:right-auto md:bottom-2 md:left-2 md:rotate-0 md:py-0.5 md:[writing-mode:horizontal-tb] xl:hidden'>
+            {img.copyright}
+          </p>
+        )}
         <img
           src={img.src}
           alt={img.alt}
@@ -54,7 +64,7 @@ export function ProjectSticky({ chapter }: ProjectStickyProps) {
         />
         {img.copyright && (
           <div className='hidden w-255.75 xl:block'>
-            <p className='font-serif text-caption text-black/30'>
+            <p className='font-serif text-caption text-black/60'>
               {img.copyright}
             </p>
           </div>
@@ -76,8 +86,17 @@ export function ProjectSticky({ chapter }: ProjectStickyProps) {
               <RichText
                 as='h3'
                 html={project.title}
-                className='mb-6 text-sticky-title text-tsb-blue xl:mt-0.75 xl:mb-6.75'
+                className={cn(
+                  "text-sticky-title text-tsb-blue xl:mt-0.75",
+                  project.subtitle ? "mb-2" : "mb-6 xl:mb-6.75",
+                )}
               />
+              {project.subtitle && (
+                <RichText
+                  html={project.subtitle}
+                  className='mb-6 font-clan text-body font-bold text-tsb-blue xl:mb-6.75'
+                />
+              )}
               <RichText
                 html={project.paragraph}
                 className='font-serif text-body hyphens-auto text-tsb-blue'
@@ -85,7 +104,7 @@ export function ProjectSticky({ chapter }: ProjectStickyProps) {
               {project.link && (
                 <LinkButton
                   href={project.link}
-                  label={content.labels.projectButton}
+                  label={project.btnText ?? content.labels.projectButton}
                   className='mt-6 xl:mt-6.75'
                 />
               )}
