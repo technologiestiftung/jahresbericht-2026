@@ -253,6 +253,8 @@
   body {
     @apply bg-background font-serif text-foreground;
     overflow-x: hidden;
+    /* Trennung erst ab 8 Zeichen, mind. 3 vor und 4 nach dem Trennstrich */
+    hyphenate-limit-chars: 8 3 4;
   }
 
   h1,
