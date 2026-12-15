@@ -1,0 +1,14 @@
+<svg role="img" aria-labelledby="svgTitle svgDesc" width="204" height="204" viewBox="60 60 380 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title id="svgTitle">Resilienz Icon</title>
+  <desc id="svgDesc">Eine Outline-Illustration: Ein Schutzschild mit einem Häkchen, daneben ein WLAN-Symbol</desc>
+  <g>
+    <path d="M251.69,316.8c0,50-35,75-76.6,89.5-2.18.74-4.55.7-6.7-.1-41.7-14.4-76.7-39.4-76.7-89.4v-70c0-5.52,4.48-10,10-10,20,0,45-12,62.4-27.2,4.38-3.74,10.82-3.74,15.2,0,17.5,15.3,42.4,27.2,62.4,27.2,5.52,0,10,4.48,10,10V316.8Z" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M141.69,306.8l20,20,40-40" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+  </g>
+  <g>
+    <path d="M309.56,246.09h.1" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M209.56,134.29c56.94-50.92,143.06-50.92,200,0" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M239.56,174.68c38.89-38.11,101.12-38.11,140,0" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <path d="M274.56,210.38c19.45-19.05,50.56-19.05,70,0" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+  </g>
+</svg>

@@ -9,21 +9,23 @@ import {
 
 import content, { type ChapterId } from "@/content";
 import BildungIcon from "@/icons/bildung-nav.svg?react";
+import KiVerwaltungIcon from "@/icons/ki-verwaltung-nav.svg?react";
 import KulturIcon from "@/icons/kultur-nav.svg?react";
 import NeueTechnologienIcon from "@/icons/neue-technologien-nav.svg?react";
-import PrototypingIcon from "@/icons/prototyping-nav.svg?react";
+import PublicDataIcon from "@/icons/public-data-nav.svg?react";
+import ResilienzIcon from "@/icons/resilienz-nav.svg?react";
 import SmartCityIcon from "@/icons/smart-city-nav.svg?react";
 import UpIcon from "@/icons/up.svg?react";
-import WeiteresIcon from "@/icons/weiteres-nav.svg?react";
 import { cn } from "@/lib/utils";
 
 const icons: Record<ChapterId, FC<SVGProps<SVGSVGElement>>> = {
   smartCity: SmartCityIcon,
+  kiVerwaltung: KiVerwaltungIcon,
+  publicData: PublicDataIcon,
+  resilienz: ResilienzIcon,
   neueTechnologien: NeueTechnologienIcon,
-  bildung: BildungIcon,
   kultur: KulturIcon,
-  prototyping: PrototypingIcon,
-  weitereAktivitaeten: WeiteresIcon,
+  bildung: BildungIcon,
 };
 
 const { chapters, labels } = content;
@@ -78,9 +80,10 @@ export function NavBar() {
   return (
     <nav
       aria-label={labels.chapterNavigation}
+      // Hidden nav: not focusable and not read by screen readers
+      inert={!isVisible}
       className={cn(
         "fixed bottom-4 left-1/2 z-30 grid -translate-x-1/2 grid-cols-[1fr_48px] gap-2 transition-all duration-500 ease-in-out md:bottom-8 md:z-10 md:grid-cols-[1fr_56px]",
-        // Hidden below the viewport edge (values from 2025)
         !isVisible &&
           "translate-y-[calc(100%+25px)] md:translate-y-[calc(100%+41px)]",
       )}
@@ -88,8 +91,9 @@ export function NavBar() {
       <div
         aria-hidden
         style={{ "--nav-index": activeIndex } as CSSProperties}
-        // Indicator moves by one icon width (48px / 56px) per chapter
-        className='absolute top-0 left-[calc(var(--nav-index)*48px)] z-11 h-0.5 w-12 translate-x-1 bg-tsb-blue transition-all duration-250 ease-in-out md:left-[calc(var(--nav-index)*56px)] md:w-14'
+        // Indicator moves by one icon width (40px / 56px) per chapter.
+        // 40px on mobile so 7 chapters + up button fit on a 375px screen.
+        className='absolute top-0 left-[calc(var(--nav-index)*40px)] z-11 h-0.5 w-10 translate-x-1 bg-tsb-blue transition-all duration-250 ease-in-out md:left-[calc(var(--nav-index)*56px)] md:w-14'
       />
       <div className='flex h-12 justify-center bg-white px-1 shadow-nav md:h-14'>
         {chapters.map((chapter, index) => {
@@ -101,7 +105,7 @@ export function NavBar() {
               aria-label={chapter.navTitle}
               aria-current={index === activeIndex ? "true" : undefined}
               onClick={() => handleChapterClick(index)}
-              className='group relative w-12 cursor-pointer p-2 md:w-14'
+              className='group relative w-10 cursor-pointer px-1 py-2 md:w-14 md:p-2'
             >
               <Icon aria-hidden className='size-8 md:size-10' />
               <span

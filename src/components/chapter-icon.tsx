@@ -1,31 +1,23 @@
 import type { FC, SVGProps } from "react";
 
 import type { ChapterId } from "@/content";
-import BildungMobile from "@/icons/bildung-mobile.svg?react";
 import Bildung from "@/icons/bildung.svg?react";
-import KulturMobile from "@/icons/kultur-mobile.svg?react";
+import KiVerwaltung from "@/icons/ki-verwaltung.svg?react";
 import Kultur from "@/icons/kultur.svg?react";
-import NeueTechnologienMobile from "@/icons/neue-technologien-mobile.svg?react";
 import NeueTechnologien from "@/icons/neue-technologien.svg?react";
-import PrototypingMobile from "@/icons/prototyping-mobile.svg?react";
-import Prototyping from "@/icons/prototyping.svg?react";
-import SmartCityMobile from "@/icons/smart-city-mobile.svg?react";
+import PublicData from "@/icons/public-data.svg?react";
+import Resilienz from "@/icons/resilienz.svg?react";
 import SmartCity from "@/icons/smart-city.svg?react";
-import WeiteresMobile from "@/icons/weiteres-mobile.svg?react";
-import Weiteres from "@/icons/weiteres.svg?react";
 
-type Icon = FC<SVGProps<SVGSVGElement>>;
-
-const icons: Record<ChapterId, { desktop: Icon; mobile: Icon }> = {
-  smartCity: { desktop: SmartCity, mobile: SmartCityMobile },
-  neueTechnologien: {
-    desktop: NeueTechnologien,
-    mobile: NeueTechnologienMobile,
-  },
-  bildung: { desktop: Bildung, mobile: BildungMobile },
-  kultur: { desktop: Kultur, mobile: KulturMobile },
-  prototyping: { desktop: Prototyping, mobile: PrototypingMobile },
-  weitereAktivitaeten: { desktop: Weiteres, mobile: WeiteresMobile },
+// The 2026 icons use one SVG for both breakpoints.
+const icons: Record<ChapterId, FC<SVGProps<SVGSVGElement>>> = {
+  smartCity: SmartCity,
+  kiVerwaltung: KiVerwaltung,
+  publicData: PublicData,
+  resilienz: Resilienz,
+  neueTechnologien: NeueTechnologien,
+  kultur: Kultur,
+  bildung: Bildung,
 };
 
 type ChapterIconProps = {
@@ -33,12 +25,12 @@ type ChapterIconProps = {
 };
 
 export function ChapterIcon({ id }: ChapterIconProps) {
-  const { desktop: Desktop, mobile: Mobile } = icons[id];
+  const Icon = icons[id];
   return (
-    // Inline SVGs like 2025 (keeps the same baseline spacing)
+    // Inline SVG like 2025 (keeps the same baseline spacing)
     <div className='text-center md:text-left'>
-      <Mobile className='inline align-baseline md:hidden' />
-      <Desktop className='hidden align-baseline md:inline' />
+      {/* 190px on mobile, 204px on desktop (sizes from 2025) */}
+      <Icon className='inline size-47.5 align-baseline md:size-51' />
     </div>
   );
 }

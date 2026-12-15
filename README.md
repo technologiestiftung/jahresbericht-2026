@@ -2,76 +2,49 @@
 
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
 
-[![All Contributors](https://img.shields.io/badge/all_contributors-0-orange.svg?style=flat-square)](#contributors-)
+[![All Contributors](https://img.shields.io/badge/all_contributors-1-orange.svg?style=flat-square)](#contributors-)
 
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
-# {repo-template}
+# Jahresbericht 2026
 
-## TODO (after you generated the repo)
-
-- [ ] Review the content of the README.md and adjust to your liking
-- [ ] Read the README.md till the end and adjust the content licensing,
-      logos, etc (I know you stopped at tbd...)
-- [ ] Fill in [CLAUDE.md](./CLAUDE.md) — project description, stack, commands and
-      conventions. Claude Code reads it at the start of every session in this repo;
-      the shared permission rules live in [.claude/settings.json](./.claude/settings.json)
-- [ ] Adjust the file [.github/CODEOWNERS](./.github/CODEOWNERS)
-- [ ] Adjust the files under [.github/ISSUE_TEMPLATE](./.github/ISSUE_TEMPLATE)
-- [ ] If you use staging and main branches use this template for [.github/renovate.json](./.github/renovate.json)
-
-```json
-{
-  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>technologiestiftung/renovate-config"],
-  "baseBranches": ["staging"]
-}
-```
-
-- [ ] Do you want to honor all kinds of contributions? Use [all-contributors](https://allcontributors.org/)
-
-```bash
-npx all-contributors-cli check
-npx all-contributors-cli add github-name doc
-```
-
-You can use it on GitHub just by commenting on PRs and issues:
-
-```plain
-@all-contributors please add @github-name for infrastructure, tests and code
-```
-
-- [ ] Add your project description
-- [ ] Get fancy shields at https://shields.io
+Website for the annual report 2026 of the Technologiestiftung Berlin, built with Vite, React,
+TypeScript and Tailwind CSS.
 
 ## Prerequisites
 
-tbd...
+- **Node.js** (version in [.nvmrc](./.nvmrc))
+- **npm**
 
 ## Installation
 
-tbd...
+```bash
+git clone https://github.com/technologiestiftung/jahresbericht-2026.git
+cd jahresbericht-2026
+npm install
+```
 
-## Usage or Deployment
+## Running the Project
 
-tbd...
+```bash
+npm run dev
+```
 
-## Development
+The dev server runs at `http://localhost:5173`. To build for production, run `npm run build`;
+the output goes to `dist/`.
 
-tbd...
+## Deployment
 
-### Working with Claude Code
+The site is deployed to Netlify ([netlify.toml](./netlify.toml)). Every merge into `main`
+triggers a new deployment. The fonts are downloaded at build time from `$FONTS_URL`, which
+must be set in the Netlify site settings.
 
-[CLAUDE.md](./CLAUDE.md) holds the project context Claude Code loads in every session —
-keep it current when commands or conventions change.
-[.claude/settings.json](./.claude/settings.json) is the shared configuration: read-only
-commands are pre-approved, pushes and merges ask first, and reads of `.env` files, keys
-and certificates are blocked. Personal overrides go in `.claude/settings.local.json`,
-which is gitignored. The TSB data protection rules in CLAUDE.md apply to every prompt.
+## Fonts
 
-## Tests
+The fonts used in this project are not public. As a member of Technologiestiftung you can
+access them via [GitHub](https://github.com/technologiestiftung/static-files).
 
-tbd...
+This project uses `*.woff` files. Paste them into `public/fonts/`.
 
 ## Contributing
 
@@ -85,8 +58,11 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
 <!-- prettier-ignore-start -->
 <!-- markdownlint-disable -->
 <table>
-  <tr>
-  </tr>
+  <tbody>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/LuiseBrandenburger"><img src="https://avatars.githubusercontent.com/u/61413319?s=64" width="64px;" alt="Luise Brandenburger"/><br /><sub><b>Luise Brandenburger</b></sub></a><br /><a href="https://github.com/technologiestiftung/jahresbericht-2026/commits?author=LuiseBrandenburger" title="Documentation">📖</a> <a href="https://github.com/technologiestiftung/jahresbericht-2026/commits?author=LuiseBrandenburger" title="Code">💻</a> <a href="https://github.com/technologiestiftung/jahresbericht-2026/pulls?q=is%3Apr+reviewed-by%3ALuiseBrandenburger" title="Reviewed Pull Requests">👀</a></td>
+    </tr>
+  </tbody>
 </table>
 
 <!-- markdownlint-restore -->
@@ -100,7 +76,7 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 
 Texts and content available as [CC BY](https://creativecommons.org/licenses/by/3.0/de/).
 
-Illustrations by {MARIA_MUSTERFRAU}, all rights reserved.
+All rights reserved.
 
 ## Credits
 
@@ -122,5 +98,3 @@ Illustrations by {MARIA_MUSTERFRAU}, all rights reserved.
     </td>
   </tr>
 </table>
-
-## Related Projects

@@ -1,7 +1,8 @@
 import { RichText } from "@/components/rich-text";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 import content from "@/content";
 import PointerIcon from "@/icons/pointer.svg?react";
+import { cn } from "@/lib/utils";
 
 type LinkButtonProps = {
   href: string;
@@ -15,14 +16,11 @@ export function LinkButton({
   className,
 }: LinkButtonProps) {
   return (
-    <Button
-      variant='tsb'
-      size='tsb'
-      nativeButton={false}
-      // Content (icon + label) is passed as children of Button, see below.
-      // eslint-disable-next-line jsx-a11y/anchor-has-content
-      render={<a href={href} target='_blank' rel='noreferrer' />}
-      className={className}
+    <a
+      href={href}
+      target='_blank'
+      rel='noreferrer'
+      className={cn(buttonVariants({ variant: "tsb", size: "tsb" }), className)}
     >
       <PointerIcon
         aria-hidden
@@ -33,6 +31,6 @@ export function LinkButton({
         html={label}
         className='translate-y-px font-clan text-body font-bold'
       />
-    </Button>
+    </a>
   );
 }
