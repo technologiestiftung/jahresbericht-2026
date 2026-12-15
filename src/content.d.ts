@@ -1,4 +1,6 @@
 // Types for src/content.js. Text fields may contain HTML (e.g. <br>, &ndash;).
+// Exception: `alt` and every field that ends up in an attribute (aria-label, alt) is plain
+// text. Use real characters there („ “ –, \u00A0), never HTML entities.
 
 export type ContentImage = {
   src: string;
@@ -47,18 +49,23 @@ export type ReviewItem = {
 export type Project = {
   id: string;
   title: string;
+  /** Optional line below the title */
+  subtitle?: string;
   paragraph: string;
   link?: string;
+  /** Button label; falls back to `labels.projectButton` */
+  btnText?: string;
   img: ContentImage;
 };
 
 export type ChapterId =
   | "smartCity"
+  | "kiVerwaltung"
+  | "publicData"
+  | "resilienz"
   | "neueTechnologien"
-  | "bildung"
   | "kultur"
-  | "prototyping"
-  | "weitereAktivitaeten";
+  | "bildung";
 
 export type Chapter = {
   id: ChapterId;
